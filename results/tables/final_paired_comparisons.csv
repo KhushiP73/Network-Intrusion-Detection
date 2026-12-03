@@ -1,0 +1,5 @@
+comparison,first_config,second_config,first_correct_second_wrong,first_wrong_second_correct,accuracy_difference_pp,mcnemar_exact_p_value,holm_adjusted_p_value
+Baseline DT versus baseline RF,B2_default,B3_default,205,279,0.019760629349341308,0.0008875276271832514,0.001775055254366503
+Best overall DT versus best overall RF,M1_default,M3_default,159,279,0.03204426380974956,1.0597791486452652e-08,3.179337445935796e-08
+"Unweighted versus balanced RF, 10 features",M3_default,M5_default,220,162,-0.015488060841384321,0.0034870102576592316,0.0034870102576592316
+Subtype RF operating threshold comparison,M8_f1_optimized,M8_recall_optimized,343,86,-0.06862813165919857,2.073197479029222e-37,8.292789916116888e-37

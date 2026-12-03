@@ -1,0 +1,16 @@
+attack_type,support
+BENIGN,310730
+DoS Hulk,25905
+DDoS,19202
+PortScan,13520
+DoS GoldenEye,1542
+FTP-Patator,890
+DoS slowloris,806
+DoS Slowhttptest,784
+SSH-Patator,483
+Bot,292
+Web Attack - Brute Force,220
+Web Attack - XSS,98
+Infiltration,5
+Web Attack - Sql Injection,3
+Heartbleed,2

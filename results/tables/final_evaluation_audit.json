@@ -1,0 +1,19 @@
+{
+    "partition_overlap": {
+        "train_validation_overlap": 0,
+        "train_test_overlap": 0,
+        "validation_test_overlap": 0
+    },
+    "test_records": 374482,
+    "test_benign": 310730,
+    "test_malicious": 63752,
+    "common_nonoverlap_records": 368541,
+    "model_files": 11,
+    "full_test_configurations": 27,
+    "model_training_performed": false,
+    "threshold_tuning_on_test": false,
+    "raw_day_experiments_may_reuse_records": true,
+    "test_sha256": "f8f10915a49f6258b10c9e563271f594d19ddbcf12517bfe8b7b420a4c9090b8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+}

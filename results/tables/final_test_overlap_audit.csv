@@ -1,0 +1,5 @@
+subset,feature_count,test_records,train_overlap,validation_overlap,development_overlap,overlap_percent,nonoverlap_records,common_records
+Correlation,47,374482,2,5,7,0.0018692487222349806,374475,368541
+Permutation_10,10,374482,2684,4156,5941,1.5864580941140027,368541,368541
+Permutation_20,20,374482,138,208,305,0.08144583718309557,374177,368541
+Full,70,374482,0,0,0,0.0,374482,368541
