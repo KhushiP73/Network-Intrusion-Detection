@@ -402,6 +402,7 @@ for model_name, model in models.items():
         labels=[0, 1],
         target_names=["Benign", "Malicious"],
         output_dict=True,
+        digits=6,
         zero_division=0
     )
 
