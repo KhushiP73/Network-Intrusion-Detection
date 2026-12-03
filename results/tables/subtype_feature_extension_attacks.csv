@@ -1,0 +1,225 @@
+model,strategy,subset,feature_count,model_file,population,attack_type,support,detected,missed,recall
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,Bot,292,250,42,0.8561643835616438
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,DDoS,19202,19194,8,0.9995833767315905
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,DoS GoldenEye,1542,1533,9,0.9941634241245136
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,DoS Hulk,25905,25874,31,0.9988033198224281
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,DoS Slowhttptest,784,778,6,0.9923469387755102
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,DoS slowloris,806,801,5,0.9937965260545906
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,FTP-Patator,890,888,2,0.9977528089887641
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,Infiltration,5,3,2,0.6
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,PortScan,13520,13501,19,0.998594674556213
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,SSH-Patator,483,479,4,0.9917184265010351
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,Web Attack - Brute Force,220,215,5,0.9772727272727273
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Full validation,Web Attack - XSS,98,97,1,0.9897959183673469
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,Bot,292,250,42,0.8561643835616438
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,DDoS,19202,19194,8,0.9995833767315905
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,DoS GoldenEye,1542,1533,9,0.9941634241245136
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,DoS Hulk,25905,25874,31,0.9988033198224281
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,DoS Slowhttptest,784,778,6,0.9923469387755102
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,DoS slowloris,806,801,5,0.9937965260545906
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,FTP-Patator,890,888,2,0.9977528089887641
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,Infiltration,5,3,2,0.6
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,PortScan,13520,13501,19,0.998594674556213
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,SSH-Patator,483,479,4,0.9917184265010351
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,Web Attack - Brute Force,220,215,5,0.9772727272727273
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Full,70,robust_decision_tree_subtype_full.joblib,Subset nonoverlap,Web Attack - XSS,98,97,1,0.9897959183673469
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,Bot,292,254,38,0.8698630136986302
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,DDoS,19202,19183,19,0.9990105197375273
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,DoS GoldenEye,1542,1523,19,0.9876783398184177
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,DoS Hulk,25905,25861,44,0.9983014861995754
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,DoS Slowhttptest,784,771,13,0.9834183673469388
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,DoS slowloris,806,803,3,0.9962779156327544
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,FTP-Patator,890,888,2,0.9977528089887641
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,Infiltration,5,5,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,PortScan,13520,13481,39,0.9971153846153846
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,SSH-Patator,483,479,4,0.9917184265010351
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,Web Attack - Brute Force,220,219,1,0.9954545454545455
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Full validation,Web Attack - XSS,98,93,5,0.9489795918367347
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,Bot,292,254,38,0.8698630136986302
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,DDoS,19199,19180,19,0.9990103651231835
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,DoS GoldenEye,1390,1371,19,0.9863309352517986
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,DoS Hulk,25825,25781,44,0.9982962245885769
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,DoS Slowhttptest,738,726,12,0.983739837398374
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,DoS slowloris,764,761,3,0.9960732984293194
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,FTP-Patator,890,888,2,0.9977528089887641
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,Infiltration,5,5,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,PortScan,13520,13481,39,0.9971153846153846
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,SSH-Patator,482,478,4,0.991701244813278
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,Web Attack - Brute Force,219,218,1,0.9954337899543378
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_10,10,robust_decision_tree_subtype_permutation_10.joblib,Subset nonoverlap,Web Attack - XSS,98,93,5,0.9489795918367347
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,Bot,292,264,28,0.9041095890410958
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,DDoS,19202,19187,15,0.9992188313717321
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,DoS GoldenEye,1542,1527,15,0.9902723735408561
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,DoS Hulk,25905,25880,25,0.9990349353406678
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,DoS Slowhttptest,784,778,6,0.9923469387755102
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,DoS slowloris,806,805,1,0.9987593052109182
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,FTP-Patator,890,884,6,0.9932584269662922
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,Infiltration,5,3,2,0.6
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,PortScan,13520,13502,18,0.9986686390532544
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,SSH-Patator,483,478,5,0.989648033126294
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,Web Attack - Brute Force,220,218,2,0.990909090909091
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,Web Attack - Sql Injection,3,2,1,0.6666666666666666
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Full validation,Web Attack - XSS,98,95,3,0.9693877551020408
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,Bot,292,264,28,0.9041095890410958
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,DDoS,19202,19187,15,0.9992188313717321
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,DoS GoldenEye,1542,1527,15,0.9902723735408561
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,DoS Hulk,25903,25878,25,0.9990348608269313
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,DoS Slowhttptest,784,778,6,0.9923469387755102
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,DoS slowloris,805,804,1,0.9987577639751553
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,FTP-Patator,890,884,6,0.9932584269662922
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,Infiltration,5,3,2,0.6
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,PortScan,13520,13502,18,0.9986686390532544
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,SSH-Patator,482,477,5,0.9896265560165975
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,Web Attack - Brute Force,219,217,2,0.9908675799086758
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,2,1,0.6666666666666666
+Decision Tree,Attack Subtype Weighted,Permutation_20,20,robust_decision_tree_subtype_permutation_20.joblib,Subset nonoverlap,Web Attack - XSS,98,95,3,0.9693877551020408
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,Bot,292,257,35,0.8801369863013698
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,DDoS,19202,19185,17,0.9991146755546297
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,DoS GoldenEye,1542,1526,16,0.9896238651102465
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,DoS Hulk,25905,25878,27,0.9989577301679212
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,DoS Slowhttptest,784,782,2,0.9974489795918368
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,DoS slowloris,806,803,3,0.9962779156327544
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,FTP-Patator,890,887,3,0.996629213483146
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,Infiltration,5,2,3,0.4
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,PortScan,13520,13500,20,0.9985207100591716
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,SSH-Patator,483,479,4,0.9917184265010351
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,Web Attack - Brute Force,220,215,5,0.9772727272727273
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Full validation,Web Attack - XSS,98,97,1,0.9897959183673469
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,Bot,292,257,35,0.8801369863013698
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,DDoS,19202,19185,17,0.9991146755546297
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,DoS GoldenEye,1542,1526,16,0.9896238651102465
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,DoS Hulk,25905,25878,27,0.9989577301679212
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,DoS Slowhttptest,784,782,2,0.9974489795918368
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,DoS slowloris,806,803,3,0.9962779156327544
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,FTP-Patator,890,887,3,0.996629213483146
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,Infiltration,5,2,3,0.4
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,PortScan,13520,13500,20,0.9985207100591716
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,SSH-Patator,483,479,4,0.9917184265010351
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,Web Attack - Brute Force,220,215,5,0.9772727272727273
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Correlation,47,robust_decision_tree_subtype_correlation.joblib,Subset nonoverlap,Web Attack - XSS,98,97,1,0.9897959183673469
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,Bot,292,252,40,0.863013698630137
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,DDoS,19202,19181,21,0.998906363920425
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,DoS GoldenEye,1542,1535,7,0.9954604409857328
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,DoS Hulk,25905,25861,44,0.9983014861995754
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,DoS Slowhttptest,784,778,6,0.9923469387755102
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,DoS slowloris,806,797,9,0.988833746898263
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,FTP-Patator,890,888,2,0.9977528089887641
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,Infiltration,5,4,1,0.8
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,PortScan,13520,13517,3,0.9997781065088758
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,SSH-Patator,483,475,8,0.9834368530020704
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,Web Attack - Brute Force,220,218,2,0.990909090909091
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Full validation,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,Bot,292,252,40,0.863013698630137
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,DDoS,19202,19181,21,0.998906363920425
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,DoS GoldenEye,1542,1535,7,0.9954604409857328
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,DoS Hulk,25905,25861,44,0.9983014861995754
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,DoS Slowhttptest,784,778,6,0.9923469387755102
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,DoS slowloris,806,797,9,0.988833746898263
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,FTP-Patator,890,888,2,0.9977528089887641
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,Infiltration,5,4,1,0.8
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,PortScan,13520,13517,3,0.9997781065088758
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,SSH-Patator,483,475,8,0.9834368530020704
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,Web Attack - Brute Force,220,218,2,0.990909090909091
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Full,70,robust_random_forest_subtype_full.joblib,Subset nonoverlap,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,Bot,292,276,16,0.9452054794520548
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,DDoS,19202,19189,13,0.9993229871888345
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,DoS GoldenEye,1542,1530,12,0.9922178988326849
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,DoS Hulk,25905,25896,9,0.9996525767226404
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,DoS Slowhttptest,784,781,3,0.9961734693877551
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,DoS slowloris,806,805,1,0.9987593052109182
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,Infiltration,5,4,1,0.8
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,PortScan,13520,13516,4,0.9997041420118343
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,SSH-Patator,483,482,1,0.9979296066252588
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,Web Attack - Brute Force,220,220,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Full validation,Web Attack - XSS,98,96,2,0.9795918367346939
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,Bot,292,276,16,0.9452054794520548
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,DDoS,19199,19186,13,0.999322881400073
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,DoS GoldenEye,1390,1378,12,0.9913669064748202
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,DoS Hulk,25825,25816,9,0.9996515004840271
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,DoS Slowhttptest,738,735,3,0.9959349593495935
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,DoS slowloris,764,763,1,0.9986910994764397
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,Infiltration,5,4,1,0.8
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,PortScan,13520,13516,4,0.9997041420118343
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,SSH-Patator,482,481,1,0.9979253112033195
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,Web Attack - Brute Force,219,219,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_10,10,robust_random_forest_subtype_permutation_10.joblib,Subset nonoverlap,Web Attack - XSS,98,96,2,0.9795918367346939
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,Bot,292,273,19,0.934931506849315
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,DDoS,19202,19185,17,0.9991146755546297
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,DoS GoldenEye,1542,1533,9,0.9941634241245136
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,DoS Hulk,25905,25885,20,0.9992279482725342
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,DoS Slowhttptest,784,780,4,0.9948979591836735
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,DoS slowloris,806,801,5,0.9937965260545906
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,Infiltration,5,3,2,0.6
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,PortScan,13520,13514,6,0.9995562130177514
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,SSH-Patator,483,479,4,0.9917184265010351
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,Web Attack - Brute Force,220,219,1,0.9954545454545455
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Full validation,Web Attack - XSS,98,93,5,0.9489795918367347
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,Bot,292,273,19,0.934931506849315
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,DDoS,19202,19185,17,0.9991146755546297
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,DoS GoldenEye,1542,1533,9,0.9941634241245136
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,DoS Hulk,25903,25883,20,0.999227888661545
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,DoS Slowhttptest,784,780,4,0.9948979591836735
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,DoS slowloris,805,800,5,0.9937888198757764
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,Infiltration,5,3,2,0.6
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,PortScan,13520,13514,6,0.9995562130177514
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,SSH-Patator,482,478,4,0.991701244813278
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,Web Attack - Brute Force,219,218,1,0.9954337899543378
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Permutation_20,20,robust_random_forest_subtype_permutation_20.joblib,Subset nonoverlap,Web Attack - XSS,98,93,5,0.9489795918367347
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,Bot,292,267,25,0.9143835616438356
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,DDoS,19202,19183,19,0.9990105197375273
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,DoS GoldenEye,1542,1527,15,0.9902723735408561
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,DoS Hulk,25905,25853,52,0.9979926655085891
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,DoS Slowhttptest,784,779,5,0.9936224489795918
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,DoS slowloris,806,799,7,0.9913151364764268
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,Infiltration,5,3,2,0.6
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,PortScan,13520,13517,3,0.9997781065088758
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,SSH-Patator,483,475,8,0.9834368530020704
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,Web Attack - Brute Force,220,219,1,0.9954545454545455
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,Web Attack - Sql Injection,3,2,1,0.6666666666666666
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Full validation,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,Bot,292,267,25,0.9143835616438356
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,DDoS,19202,19183,19,0.9990105197375273
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,DoS GoldenEye,1542,1527,15,0.9902723735408561
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,DoS Hulk,25905,25853,52,0.9979926655085891
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,DoS Slowhttptest,784,779,5,0.9936224489795918
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,DoS slowloris,806,799,7,0.9913151364764268
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,Infiltration,5,3,2,0.6
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,PortScan,13520,13517,3,0.9997781065088758
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,SSH-Patator,483,475,8,0.9834368530020704
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,Web Attack - Brute Force,220,219,1,0.9954545454545455
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,Web Attack - Sql Injection,3,2,1,0.6666666666666666
+Random Forest,Attack Subtype Weighted,Correlation,47,robust_random_forest_subtype_correlation.joblib,Subset nonoverlap,Web Attack - XSS,98,92,6,0.9387755102040817

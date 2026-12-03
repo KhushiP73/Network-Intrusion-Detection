@@ -1,0 +1,289 @@
+holdout_day,model,strategy,subset,population,feature_count,attack_type,support,detected,missed,recall,unseen_attack
+wednesday,Decision Tree,Unweighted,Full,Full holdout,70,DoS GoldenEye,10293,0,10293,0.0,True
+wednesday,Decision Tree,Unweighted,Full,Full holdout,70,DoS Hulk,230124,1480,228644,0.006431315290886652,True
+wednesday,Decision Tree,Unweighted,Full,Full holdout,70,DoS Slowhttptest,5499,227,5272,0.04128023276959447,True
+wednesday,Decision Tree,Unweighted,Full,Full holdout,70,DoS slowloris,5796,1042,4754,0.17977915804002761,True
+wednesday,Decision Tree,Unweighted,Full,Full holdout,70,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,DoS GoldenEye,10293,0,10293,0.0,True
+wednesday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,DoS Hulk,229778,1480,228298,0.006440999573501379,True
+wednesday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,DoS Slowhttptest,5499,227,5272,0.04128023276959447,True
+wednesday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,DoS slowloris,5796,1042,4754,0.17977915804002761,True
+wednesday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Unweighted,Full,Common nonoverlap,70,DoS GoldenEye,10293,0,10293,0.0,True
+wednesday,Decision Tree,Unweighted,Full,Common nonoverlap,70,DoS Hulk,229739,1442,228297,0.0062766878936532326,True
+wednesday,Decision Tree,Unweighted,Full,Common nonoverlap,70,DoS Slowhttptest,5495,227,5268,0.041310282074613285,True
+wednesday,Decision Tree,Unweighted,Full,Common nonoverlap,70,DoS slowloris,5796,1042,4754,0.17977915804002761,True
+wednesday,Decision Tree,Unweighted,Full,Common nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,DoS GoldenEye,10293,158,10135,0.015350238025842806,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,DoS Hulk,230124,1308,228816,0.005683892162486312,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,DoS Slowhttptest,5499,287,5212,0.05219130751045645,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,DoS GoldenEye,10293,158,10135,0.015350238025842806,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,DoS Hulk,229739,1269,228470,0.005523659457036028,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,DoS Slowhttptest,5495,287,5208,0.05222929936305733,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,DoS GoldenEye,10293,158,10135,0.015350238025842806,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,DoS Hulk,229739,1269,228470,0.005523659457036028,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,DoS Slowhttptest,5495,287,5208,0.05222929936305733,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Class Balanced,Full,Full holdout,70,DoS GoldenEye,10293,4484,5809,0.43563586903720974,True
+wednesday,Decision Tree,Class Balanced,Full,Full holdout,70,DoS Hulk,230124,55741,174383,0.24222158488467088,True
+wednesday,Decision Tree,Class Balanced,Full,Full holdout,70,DoS Slowhttptest,5499,10,5489,0.0018185124568103291,True
+wednesday,Decision Tree,Class Balanced,Full,Full holdout,70,DoS slowloris,5796,140,5656,0.024154589371980676,True
+wednesday,Decision Tree,Class Balanced,Full,Full holdout,70,Heartbleed,11,4,7,0.36363636363636365,True
+wednesday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,DoS GoldenEye,10293,4484,5809,0.43563586903720974,True
+wednesday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,DoS Hulk,229778,55732,174046,0.24254715420971545,True
+wednesday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,DoS Slowhttptest,5499,10,5489,0.0018185124568103291,True
+wednesday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,DoS slowloris,5796,140,5656,0.024154589371980676,True
+wednesday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,Heartbleed,11,4,7,0.36363636363636365,True
+wednesday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,DoS GoldenEye,10293,4484,5809,0.43563586903720974,True
+wednesday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,DoS Hulk,229739,55693,174046,0.24241857063885539,True
+wednesday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,DoS Slowhttptest,5495,10,5485,0.0018198362147406734,True
+wednesday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,DoS slowloris,5796,140,5656,0.024154589371980676,True
+wednesday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,Heartbleed,11,4,7,0.36363636363636365,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,DoS GoldenEye,10293,3209,7084,0.31176527737297194,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,DoS Hulk,230124,60306,169818,0.2620587161704125,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,DoS Slowhttptest,5499,914,4585,0.16621203855246408,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,DoS slowloris,5796,1847,3949,0.3186680469289165,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,Heartbleed,11,11,0,1.0,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS GoldenEye,10293,3209,7084,0.31176527737297194,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS Hulk,229739,60267,169472,0.26232812017115076,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS Slowhttptest,5495,914,4581,0.16633303002729755,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS slowloris,5796,1847,3949,0.3186680469289165,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,Heartbleed,11,11,0,1.0,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,DoS GoldenEye,10293,3209,7084,0.31176527737297194,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,DoS Hulk,229739,60267,169472,0.26232812017115076,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,DoS Slowhttptest,5495,914,4581,0.16633303002729755,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,DoS slowloris,5796,1847,3949,0.3186680469289165,True
+wednesday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,Heartbleed,11,11,0,1.0,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,DoS GoldenEye,10293,107,10186,0.010395414359273292,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,DoS Hulk,230124,6789,223335,0.02950148615529019,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,DoS Slowhttptest,5499,10,5489,0.0018185124568103291,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,DoS slowloris,5796,14,5782,0.0024154589371980675,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS GoldenEye,10293,107,10186,0.010395414359273292,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS Hulk,229778,6780,222998,0.029506741289418482,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS Slowhttptest,5499,10,5489,0.0018185124568103291,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS slowloris,5796,14,5782,0.0024154589371980675,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS GoldenEye,10293,107,10186,0.010395414359273292,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS Hulk,229739,6751,222988,0.029385520090189302,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS Slowhttptest,5495,10,5485,0.0018198362147406734,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS slowloris,5796,14,5782,0.0024154589371980675,True
+wednesday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS GoldenEye,10293,289,10004,0.028077334110560574,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS Hulk,230124,12983,217141,0.05641740974431176,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS Slowhttptest,5499,460,5039,0.08365157301327514,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS slowloris,5796,18,5778,0.003105590062111801,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS GoldenEye,10293,289,10004,0.028077334110560574,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS Hulk,229739,12944,216795,0.0563421970148734,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS Slowhttptest,5495,460,5035,0.08371246587807098,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS slowloris,5796,18,5778,0.003105590062111801,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS GoldenEye,10293,289,10004,0.028077334110560574,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS Hulk,229739,12944,216795,0.0563421970148734,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS Slowhttptest,5495,460,5035,0.08371246587807098,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS slowloris,5796,18,5778,0.003105590062111801,True
+wednesday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Unweighted,Full,Full holdout,70,DoS GoldenEye,10293,0,10293,0.0,True
+wednesday,Random Forest,Unweighted,Full,Full holdout,70,DoS Hulk,230124,1135,228989,0.004932123550781318,True
+wednesday,Random Forest,Unweighted,Full,Full holdout,70,DoS Slowhttptest,5499,22,5477,0.004000727404982724,True
+wednesday,Random Forest,Unweighted,Full,Full holdout,70,DoS slowloris,5796,2,5794,0.0003450655624568668,True
+wednesday,Random Forest,Unweighted,Full,Full holdout,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Unweighted,Full,Subset nonoverlap,70,DoS GoldenEye,10293,0,10293,0.0,True
+wednesday,Random Forest,Unweighted,Full,Subset nonoverlap,70,DoS Hulk,229778,1135,228643,0.004939550348597342,True
+wednesday,Random Forest,Unweighted,Full,Subset nonoverlap,70,DoS Slowhttptest,5499,22,5477,0.004000727404982724,True
+wednesday,Random Forest,Unweighted,Full,Subset nonoverlap,70,DoS slowloris,5796,2,5794,0.0003450655624568668,True
+wednesday,Random Forest,Unweighted,Full,Subset nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Unweighted,Full,Common nonoverlap,70,DoS GoldenEye,10293,0,10293,0.0,True
+wednesday,Random Forest,Unweighted,Full,Common nonoverlap,70,DoS Hulk,229739,1097,228642,0.004774983785948403,True
+wednesday,Random Forest,Unweighted,Full,Common nonoverlap,70,DoS Slowhttptest,5495,22,5473,0.004003639672429482,True
+wednesday,Random Forest,Unweighted,Full,Common nonoverlap,70,DoS slowloris,5796,2,5794,0.0003450655624568668,True
+wednesday,Random Forest,Unweighted,Full,Common nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Unweighted,Permutation_10,Full holdout,10,DoS GoldenEye,10293,29,10264,0.002817448751578743,True
+wednesday,Random Forest,Unweighted,Permutation_10,Full holdout,10,DoS Hulk,230124,888,229236,0.0038587891745319913,True
+wednesday,Random Forest,Unweighted,Permutation_10,Full holdout,10,DoS Slowhttptest,5499,3,5496,0.0005455537370430987,True
+wednesday,Random Forest,Unweighted,Permutation_10,Full holdout,10,DoS slowloris,5796,3,5793,0.0005175983436853002,True
+wednesday,Random Forest,Unweighted,Permutation_10,Full holdout,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,DoS GoldenEye,10293,29,10264,0.002817448751578743,True
+wednesday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,DoS Hulk,229739,849,228890,0.0036954979346127564,True
+wednesday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,DoS Slowhttptest,5495,3,5492,0.000545950864422202,True
+wednesday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,DoS slowloris,5796,3,5793,0.0005175983436853002,True
+wednesday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,DoS GoldenEye,10293,29,10264,0.002817448751578743,True
+wednesday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,DoS Hulk,229739,849,228890,0.0036954979346127564,True
+wednesday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,DoS Slowhttptest,5495,3,5492,0.000545950864422202,True
+wednesday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,DoS slowloris,5796,3,5793,0.0005175983436853002,True
+wednesday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Class Balanced,Full,Full holdout,70,DoS GoldenEye,10293,107,10186,0.010395414359273292,True
+wednesday,Random Forest,Class Balanced,Full,Full holdout,70,DoS Hulk,230124,2413,227711,0.010485651214128035,True
+wednesday,Random Forest,Class Balanced,Full,Full holdout,70,DoS Slowhttptest,5499,76,5423,0.013820694671758501,True
+wednesday,Random Forest,Class Balanced,Full,Full holdout,70,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Random Forest,Class Balanced,Full,Full holdout,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,DoS GoldenEye,10293,107,10186,0.010395414359273292,True
+wednesday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,DoS Hulk,229778,2413,227365,0.01050144052085056,True
+wednesday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,DoS Slowhttptest,5499,76,5423,0.013820694671758501,True
+wednesday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Class Balanced,Full,Common nonoverlap,70,DoS GoldenEye,10293,107,10186,0.010395414359273292,True
+wednesday,Random Forest,Class Balanced,Full,Common nonoverlap,70,DoS Hulk,229739,2374,227365,0.010333465367221064,True
+wednesday,Random Forest,Class Balanced,Full,Common nonoverlap,70,DoS Slowhttptest,5495,76,5419,0.013830755232029117,True
+wednesday,Random Forest,Class Balanced,Full,Common nonoverlap,70,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Random Forest,Class Balanced,Full,Common nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,DoS GoldenEye,10293,192,10101,0.018653453803555816,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,DoS Hulk,230124,2129,227995,0.009251533955606543,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,DoS Slowhttptest,5499,42,5457,0.007637752318603383,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,DoS slowloris,5796,9,5787,0.0015527950310559005,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS GoldenEye,10293,192,10101,0.018653453803555816,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS Hulk,229739,2090,227649,0.009097279956820565,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS Slowhttptest,5495,42,5453,0.007643312101910828,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,DoS slowloris,5796,9,5787,0.0015527950310559005,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,DoS GoldenEye,10293,192,10101,0.018653453803555816,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,DoS Hulk,229739,2090,227649,0.009097279956820565,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,DoS Slowhttptest,5495,42,5453,0.007643312101910828,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,DoS slowloris,5796,9,5787,0.0015527950310559005,True
+wednesday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,DoS GoldenEye,10293,366,9927,0.03555814631302827,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,DoS Hulk,230124,2739,227385,0.01190227877144496,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,DoS Slowhttptest,5499,5,5494,0.0009092562284051646,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS GoldenEye,10293,366,9927,0.03555814631302827,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS Hulk,229778,2739,227039,0.011920201237716404,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS Slowhttptest,5499,5,5494,0.0009092562284051646,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS GoldenEye,10293,366,9927,0.03555814631302827,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS Hulk,229739,2700,227039,0.011752466929863889,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS Slowhttptest,5495,5,5490,0.0009099181073703367,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,DoS slowloris,5796,6,5790,0.0010351966873706005,True
+wednesday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS GoldenEye,10293,379,9914,0.036821140580977366,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS Hulk,230124,5677,224447,0.024669308720515894,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS Slowhttptest,5499,444,5055,0.08074195308237861,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,DoS slowloris,5796,4,5792,0.0006901311249137336,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS GoldenEye,10293,379,9914,0.036821140580977366,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS Hulk,229739,5638,224101,0.024540892055767632,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS Slowhttptest,5495,444,5051,0.0808007279344859,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DoS slowloris,5796,4,5792,0.0006901311249137336,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,Heartbleed,11,0,11,0.0,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS GoldenEye,10293,379,9914,0.036821140580977366,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS Hulk,229739,5638,224101,0.024540892055767632,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS Slowhttptest,5495,444,5051,0.0808007279344859,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DoS slowloris,5796,4,5792,0.0006901311249137336,True
+wednesday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,Heartbleed,11,0,11,0.0,True
+friday,Decision Tree,Unweighted,Full,Full holdout,70,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Unweighted,Full,Full holdout,70,DDoS,128025,80896,47129,0.6318765866041789,True
+friday,Decision Tree,Unweighted,Full,Full holdout,70,PortScan,158804,796,158008,0.005012468199793456,True
+friday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,DDoS,128025,80896,47129,0.6318765866041789,True
+friday,Decision Tree,Unweighted,Full,Subset nonoverlap,70,PortScan,158643,796,157847,0.005017555139527115,True
+friday,Decision Tree,Unweighted,Full,Common nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Unweighted,Full,Common nonoverlap,70,DDoS,128025,80896,47129,0.6318765866041789,True
+friday,Decision Tree,Unweighted,Full,Common nonoverlap,70,PortScan,158643,796,157847,0.005017555139527115,True
+friday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,DDoS,128025,80930,47095,0.6321421597344269,True
+friday,Decision Tree,Unweighted,Permutation_10,Full holdout,10,PortScan,158804,608,158196,0.0038286189264754036,True
+friday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,DDoS,128025,80930,47095,0.6321421597344269,True
+friday,Decision Tree,Unweighted,Permutation_10,Subset nonoverlap,10,PortScan,158643,608,158035,0.0038325044281815146,True
+friday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,DDoS,128025,80930,47095,0.6321421597344269,True
+friday,Decision Tree,Unweighted,Permutation_10,Common nonoverlap,10,PortScan,158643,608,158035,0.0038325044281815146,True
+friday,Decision Tree,Class Balanced,Full,Full holdout,70,Bot,1956,2,1954,0.0010224948875255625,True
+friday,Decision Tree,Class Balanced,Full,Full holdout,70,DDoS,128025,115695,12330,0.9036906854130052,True
+friday,Decision Tree,Class Balanced,Full,Full holdout,70,PortScan,158804,2373,156431,0.014942948540339035,True
+friday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,Bot,1956,2,1954,0.0010224948875255625,True
+friday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,DDoS,128025,115695,12330,0.9036906854130052,True
+friday,Decision Tree,Class Balanced,Full,Subset nonoverlap,70,PortScan,158643,2373,156270,0.014958113500122917,True
+friday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,Bot,1956,2,1954,0.0010224948875255625,True
+friday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,DDoS,128025,115695,12330,0.9036906854130052,True
+friday,Decision Tree,Class Balanced,Full,Common nonoverlap,70,PortScan,158643,2373,156270,0.014958113500122917,True
+friday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,Bot,1956,1,1955,0.0005112474437627812,True
+friday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,DDoS,128025,89319,38706,0.6976684241359109,True
+friday,Decision Tree,Class Balanced,Permutation_10,Full holdout,10,PortScan,158804,798,158006,0.005025062340998967,True
+friday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,Bot,1956,1,1955,0.0005112474437627812,True
+friday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,DDoS,128025,89319,38706,0.6976684241359109,True
+friday,Decision Tree,Class Balanced,Permutation_10,Subset nonoverlap,10,PortScan,158643,798,157845,0.005030162061988238,True
+friday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,Bot,1956,1,1955,0.0005112474437627812,True
+friday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,DDoS,128025,89319,38706,0.6976684241359109,True
+friday,Decision Tree,Class Balanced,Permutation_10,Common nonoverlap,10,PortScan,158643,798,157845,0.005030162061988238,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,DDoS,128025,23966,104059,0.18719781292716267,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Full holdout,70,PortScan,158804,161,158643,0.0010138283670436514,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,DDoS,128025,23966,104059,0.18719781292716267,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Subset nonoverlap,70,PortScan,158643,161,158482,0.001014857258120434,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,DDoS,128025,23966,104059,0.18719781292716267,True
+friday,Decision Tree,Attack Subtype Weighted,Full,Common nonoverlap,70,PortScan,158643,161,158482,0.001014857258120434,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,Bot,1956,22,1934,0.011247443762781187,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,DDoS,128025,37724,90301,0.2946611989845733,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Full holdout,10,PortScan,158804,839,157965,0.005283242235711947,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,Bot,1956,22,1934,0.011247443762781187,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DDoS,128025,37724,90301,0.2946611989845733,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,PortScan,158643,839,157804,0.0052886039724412675,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,Bot,1956,22,1934,0.011247443762781187,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DDoS,128025,37724,90301,0.2946611989845733,True
+friday,Decision Tree,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,PortScan,158643,839,157804,0.0052886039724412675,True
+friday,Random Forest,Unweighted,Full,Full holdout,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Unweighted,Full,Full holdout,70,DDoS,128025,81171,46854,0.63402460456942,True
+friday,Random Forest,Unweighted,Full,Full holdout,70,PortScan,158804,359,158445,0.00226064834638926,True
+friday,Random Forest,Unweighted,Full,Subset nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Unweighted,Full,Subset nonoverlap,70,DDoS,128025,81171,46854,0.63402460456942,True
+friday,Random Forest,Unweighted,Full,Subset nonoverlap,70,PortScan,158643,359,158284,0.002262942581771651,True
+friday,Random Forest,Unweighted,Full,Common nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Unweighted,Full,Common nonoverlap,70,DDoS,128025,81171,46854,0.63402460456942,True
+friday,Random Forest,Unweighted,Full,Common nonoverlap,70,PortScan,158643,359,158284,0.002262942581771651,True
+friday,Random Forest,Unweighted,Permutation_10,Full holdout,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Unweighted,Permutation_10,Full holdout,10,DDoS,128025,79497,48528,0.6209490333919157,True
+friday,Random Forest,Unweighted,Permutation_10,Full holdout,10,PortScan,158804,510,158294,0.0032115060074053552,True
+friday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,DDoS,128025,79497,48528,0.6209490333919157,True
+friday,Random Forest,Unweighted,Permutation_10,Subset nonoverlap,10,PortScan,158643,510,158133,0.0032147652275864675,True
+friday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,DDoS,128025,79497,48528,0.6209490333919157,True
+friday,Random Forest,Unweighted,Permutation_10,Common nonoverlap,10,PortScan,158643,510,158133,0.0032147652275864675,True
+friday,Random Forest,Class Balanced,Full,Full holdout,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Class Balanced,Full,Full holdout,70,DDoS,128025,81329,46696,0.6352587385276314,True
+friday,Random Forest,Class Balanced,Full,Full holdout,70,PortScan,158804,353,158451,0.002222865922772726,True
+friday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,DDoS,128025,81329,46696,0.6352587385276314,True
+friday,Random Forest,Class Balanced,Full,Subset nonoverlap,70,PortScan,158643,353,158290,0.002225121814388281,True
+friday,Random Forest,Class Balanced,Full,Common nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Class Balanced,Full,Common nonoverlap,70,DDoS,128025,81329,46696,0.6352587385276314,True
+friday,Random Forest,Class Balanced,Full,Common nonoverlap,70,PortScan,158643,353,158290,0.002225121814388281,True
+friday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,DDoS,128025,24122,103903,0.18841632493653585,True
+friday,Random Forest,Class Balanced,Permutation_10,Full holdout,10,PortScan,158804,271,158533,0.001706506133346767,True
+friday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,DDoS,128025,24122,103903,0.18841632493653585,True
+friday,Random Forest,Class Balanced,Permutation_10,Subset nonoverlap,10,PortScan,158643,271,158372,0.001708237993482221,True
+friday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,DDoS,128025,24122,103903,0.18841632493653585,True
+friday,Random Forest,Class Balanced,Permutation_10,Common nonoverlap,10,PortScan,158643,271,158372,0.001708237993482221,True
+friday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,DDoS,128025,81157,46868,0.6339152509275532,True
+friday,Random Forest,Attack Subtype Weighted,Full,Full holdout,70,PortScan,158804,422,158382,0.002657363794362862,True
+friday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,DDoS,128025,81157,46868,0.6339152509275532,True
+friday,Random Forest,Attack Subtype Weighted,Full,Subset nonoverlap,70,PortScan,158643,422,158221,0.002660060639297038,True
+friday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,DDoS,128025,81157,46868,0.6339152509275532,True
+friday,Random Forest,Attack Subtype Weighted,Full,Common nonoverlap,70,PortScan,158643,422,158221,0.002660060639297038,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,DDoS,128025,72079,55946,0.5630072251513376,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Full holdout,10,PortScan,158804,571,158233,0.0035956273141734465,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,DDoS,128025,72079,55946,0.5630072251513376,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Subset nonoverlap,10,PortScan,158643,571,158072,0.0035992763626507317,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,Bot,1956,0,1956,0.0,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,DDoS,128025,72079,55946,0.5630072251513376,True
+friday,Random Forest,Attack Subtype Weighted,Permutation_10,Common nonoverlap,10,PortScan,158643,571,158072,0.0035992763626507317,True

@@ -1,0 +1,3 @@
+holdout_day,original_development_rows,training_conflicts_removed,training_duplicates_removed,cleaned_development_rows,sampled_training_rows,holdout_rows,feature_count,unseen_attack_categories
+wednesday,2136470,1627,224588,1910255,210046,691406,70,DoS GoldenEye; DoS Hulk; DoS Slowhttptest; DoS slowloris; Heartbleed
+friday,2125158,4905,215443,1904810,210055,702718,70,Bot; DDoS; PortScan
