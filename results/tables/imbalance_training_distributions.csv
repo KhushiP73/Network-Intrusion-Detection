@@ -1,0 +1,121 @@
+model,strategy,attack_type,count
+Decision Tree,Unweighted,BENIGN,174250
+Decision Tree,Unweighted,DoS Hulk,14527
+Decision Tree,Unweighted,DDoS,10768
+Decision Tree,Unweighted,PortScan,7581
+Decision Tree,Unweighted,DoS GoldenEye,865
+Decision Tree,Unweighted,FTP-Patator,499
+Decision Tree,Unweighted,DoS slowloris,452
+Decision Tree,Unweighted,DoS Slowhttptest,440
+Decision Tree,Unweighted,SSH-Patator,271
+Decision Tree,Unweighted,Bot,164
+Decision Tree,Unweighted,Web Attack - Brute Force,124
+Decision Tree,Unweighted,Web Attack - XSS,55
+Decision Tree,Unweighted,Infiltration,26
+Decision Tree,Unweighted,Web Attack - Sql Injection,15
+Decision Tree,Unweighted,Heartbleed,7
+Decision Tree,Binary Balanced,BENIGN,174250
+Decision Tree,Binary Balanced,DoS Hulk,14527
+Decision Tree,Binary Balanced,DDoS,10768
+Decision Tree,Binary Balanced,PortScan,7581
+Decision Tree,Binary Balanced,DoS GoldenEye,865
+Decision Tree,Binary Balanced,FTP-Patator,499
+Decision Tree,Binary Balanced,DoS slowloris,452
+Decision Tree,Binary Balanced,DoS Slowhttptest,440
+Decision Tree,Binary Balanced,SSH-Patator,271
+Decision Tree,Binary Balanced,Bot,164
+Decision Tree,Binary Balanced,Web Attack - Brute Force,124
+Decision Tree,Binary Balanced,Web Attack - XSS,55
+Decision Tree,Binary Balanced,Infiltration,26
+Decision Tree,Binary Balanced,Web Attack - Sql Injection,15
+Decision Tree,Binary Balanced,Heartbleed,7
+Decision Tree,Undersampling 2:1,BENIGN,71588
+Decision Tree,Undersampling 2:1,DoS Hulk,14527
+Decision Tree,Undersampling 2:1,DDoS,10768
+Decision Tree,Undersampling 2:1,PortScan,7581
+Decision Tree,Undersampling 2:1,DoS GoldenEye,865
+Decision Tree,Undersampling 2:1,FTP-Patator,499
+Decision Tree,Undersampling 2:1,DoS slowloris,452
+Decision Tree,Undersampling 2:1,DoS Slowhttptest,440
+Decision Tree,Undersampling 2:1,SSH-Patator,271
+Decision Tree,Undersampling 2:1,Bot,164
+Decision Tree,Undersampling 2:1,Web Attack - Brute Force,124
+Decision Tree,Undersampling 2:1,Web Attack - XSS,55
+Decision Tree,Undersampling 2:1,Infiltration,26
+Decision Tree,Undersampling 2:1,Web Attack - Sql Injection,15
+Decision Tree,Undersampling 2:1,Heartbleed,7
+Decision Tree,Attack Subtype Weighted,BENIGN,174250
+Decision Tree,Attack Subtype Weighted,DoS Hulk,14527
+Decision Tree,Attack Subtype Weighted,DDoS,10768
+Decision Tree,Attack Subtype Weighted,PortScan,7581
+Decision Tree,Attack Subtype Weighted,DoS GoldenEye,865
+Decision Tree,Attack Subtype Weighted,FTP-Patator,499
+Decision Tree,Attack Subtype Weighted,DoS slowloris,452
+Decision Tree,Attack Subtype Weighted,DoS Slowhttptest,440
+Decision Tree,Attack Subtype Weighted,SSH-Patator,271
+Decision Tree,Attack Subtype Weighted,Bot,164
+Decision Tree,Attack Subtype Weighted,Web Attack - Brute Force,124
+Decision Tree,Attack Subtype Weighted,Web Attack - XSS,55
+Decision Tree,Attack Subtype Weighted,Infiltration,26
+Decision Tree,Attack Subtype Weighted,Web Attack - Sql Injection,15
+Decision Tree,Attack Subtype Weighted,Heartbleed,7
+Random Forest,Unweighted,BENIGN,174250
+Random Forest,Unweighted,DoS Hulk,14527
+Random Forest,Unweighted,DDoS,10768
+Random Forest,Unweighted,PortScan,7581
+Random Forest,Unweighted,DoS GoldenEye,865
+Random Forest,Unweighted,FTP-Patator,499
+Random Forest,Unweighted,DoS slowloris,452
+Random Forest,Unweighted,DoS Slowhttptest,440
+Random Forest,Unweighted,SSH-Patator,271
+Random Forest,Unweighted,Bot,164
+Random Forest,Unweighted,Web Attack - Brute Force,124
+Random Forest,Unweighted,Web Attack - XSS,55
+Random Forest,Unweighted,Infiltration,26
+Random Forest,Unweighted,Web Attack - Sql Injection,15
+Random Forest,Unweighted,Heartbleed,7
+Random Forest,Binary Balanced,BENIGN,174250
+Random Forest,Binary Balanced,DoS Hulk,14527
+Random Forest,Binary Balanced,DDoS,10768
+Random Forest,Binary Balanced,PortScan,7581
+Random Forest,Binary Balanced,DoS GoldenEye,865
+Random Forest,Binary Balanced,FTP-Patator,499
+Random Forest,Binary Balanced,DoS slowloris,452
+Random Forest,Binary Balanced,DoS Slowhttptest,440
+Random Forest,Binary Balanced,SSH-Patator,271
+Random Forest,Binary Balanced,Bot,164
+Random Forest,Binary Balanced,Web Attack - Brute Force,124
+Random Forest,Binary Balanced,Web Attack - XSS,55
+Random Forest,Binary Balanced,Infiltration,26
+Random Forest,Binary Balanced,Web Attack - Sql Injection,15
+Random Forest,Binary Balanced,Heartbleed,7
+Random Forest,Undersampling 2:1,BENIGN,71588
+Random Forest,Undersampling 2:1,DoS Hulk,14527
+Random Forest,Undersampling 2:1,DDoS,10768
+Random Forest,Undersampling 2:1,PortScan,7581
+Random Forest,Undersampling 2:1,DoS GoldenEye,865
+Random Forest,Undersampling 2:1,FTP-Patator,499
+Random Forest,Undersampling 2:1,DoS slowloris,452
+Random Forest,Undersampling 2:1,DoS Slowhttptest,440
+Random Forest,Undersampling 2:1,SSH-Patator,271
+Random Forest,Undersampling 2:1,Bot,164
+Random Forest,Undersampling 2:1,Web Attack - Brute Force,124
+Random Forest,Undersampling 2:1,Web Attack - XSS,55
+Random Forest,Undersampling 2:1,Infiltration,26
+Random Forest,Undersampling 2:1,Web Attack - Sql Injection,15
+Random Forest,Undersampling 2:1,Heartbleed,7
+Random Forest,Attack Subtype Weighted,BENIGN,174250
+Random Forest,Attack Subtype Weighted,DoS Hulk,14527
+Random Forest,Attack Subtype Weighted,DDoS,10768
+Random Forest,Attack Subtype Weighted,PortScan,7581
+Random Forest,Attack Subtype Weighted,DoS GoldenEye,865
+Random Forest,Attack Subtype Weighted,FTP-Patator,499
+Random Forest,Attack Subtype Weighted,DoS slowloris,452
+Random Forest,Attack Subtype Weighted,DoS Slowhttptest,440
+Random Forest,Attack Subtype Weighted,SSH-Patator,271
+Random Forest,Attack Subtype Weighted,Bot,164
+Random Forest,Attack Subtype Weighted,Web Attack - Brute Force,124
+Random Forest,Attack Subtype Weighted,Web Attack - XSS,55
+Random Forest,Attack Subtype Weighted,Infiltration,26
+Random Forest,Attack Subtype Weighted,Web Attack - Sql Injection,15
+Random Forest,Attack Subtype Weighted,Heartbleed,7

@@ -187,6 +187,32 @@ def run_experiment(
         eval_hashes.isin(train_hashes).sum()
     )
 
+    overlap_mask = eval_hashes.isin(train_hashes)
+
+    eval_data = eval_data.loc[
+        ~overlap_mask
+    ].copy()
+
+    X_eval = eval_data[selected_features]
+    y_eval = eval_data["Target"]
+
+    assert len(X_eval) > 0
+    assert set(y_eval.unique()) == {0, 1}
+
+    remaining_hashes = pd.util.hash_pandas_object(
+        X_eval.astype("float32"),
+        index=False
+    )
+
+    assert not remaining_hashes.isin(
+        train_hashes
+    ).any()
+
+    print(
+        f"Overlapping evaluation records removed: "
+        f"{overlap_rows:,}"
+    )
+
     start = perf_counter()
 
     model.fit(X_train, y_train)
@@ -228,8 +254,9 @@ def run_experiment(
         "feature_count":
             len(selected_features),
 
-        "overlapping_input_rows":
-            overlap_rows,
+        "overlapping_input_rows": 0,
+
+        "overlap_rows_removed": overlap_rows,
 
         "training_accuracy":
             accuracy_score(
@@ -332,13 +359,12 @@ def run_experiment(
         f"Overlapping inputs: "
         f"{overlap_rows}"
     )
+    print("Remaining train-evaluation overlap: 0")
 
     return model
 
 
-# ==========================================
-# 6. Source-day generalization
-# ==========================================
+# Source-day generalization
 
 for name, estimator in models.items():
 

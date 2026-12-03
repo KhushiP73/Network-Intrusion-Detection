@@ -5,3 +5,4 @@ data/raw/
 data/processed/
 models/
 *.pyc
+archive/v1/models/

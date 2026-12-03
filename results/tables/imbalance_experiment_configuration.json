@@ -1,0 +1,19 @@
+{
+    "random_state": 42,
+    "undersampling_ratio": 2.0,
+    "weight_exponent": 0.5,
+    "minimum_raw_weight": 0.25,
+    "maximum_raw_weight": 10.0,
+    "binary_weights": {
+        "0": 0.6027087517934003,
+        "1": 2.934067162094206
+    },
+    "training_validation_overlap": 0,
+    "strategies": [
+        "Unweighted",
+        "Binary Balanced",
+        "Undersampling 2:1",
+        "Attack Subtype Weighted"
+    ],
+    "test_evaluated": false
+}

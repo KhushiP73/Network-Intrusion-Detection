@@ -219,7 +219,7 @@ for file in csv_files:
         df[column] = pd.to_numeric(
             df[column],
             errors="coerce"
-        ).astype("float64")
+        ).astype("float32")
 
     # Identify infinite values
     infinite_rows = int(
@@ -591,7 +591,7 @@ def feature_hashes(dataset):
 
     return set(
         pd.util.hash_pandas_object(
-            dataset[selected_features],
+            dataset[selected_features].astype("float32"),
             index=False
         ).tolist()
     )
@@ -604,7 +604,7 @@ train_hashes = feature_hashes(train_df)
 
 validation_hash_series = (
     pd.util.hash_pandas_object(
-        validation_df[selected_features],
+        validation_df[selected_features].astype("float32"),
         index=False
     )
 )
@@ -626,7 +626,7 @@ validation_hashes = feature_hashes(
 )
 
 test_hash_series = pd.util.hash_pandas_object(
-    test_df[selected_features],
+    test_df[selected_features].astype("float32"),
     index=False
 )
 

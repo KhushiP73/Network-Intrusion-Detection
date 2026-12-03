@@ -1,0 +1,4 @@
+partition,total_records,benign_records,malicious_records,malicious_percentage
+train,210042,174572,35470,16.887098770722044
+validation,377912,314154,63758,16.871123436143865
+test,377912,314154,63758,16.871123436143865

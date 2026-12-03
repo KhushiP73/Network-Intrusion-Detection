@@ -1,0 +1,17 @@
+{
+    "Decision Tree": {
+        "min_samples_split": 20,
+        "min_samples_leaf": 1,
+        "max_depth": 25,
+        "criterion": "gini",
+        "ccp_alpha": 1e-06
+    },
+    "Random Forest": {
+        "n_estimators": 50,
+        "min_samples_split": 5,
+        "min_samples_leaf": 5,
+        "max_features": "log2",
+        "max_depth": 20,
+        "criterion": "entropy"
+    }
+}

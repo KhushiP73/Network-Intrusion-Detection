@@ -1,0 +1,15 @@
+attack_type,count,percentage,binary_class
+Heartbleed,11,0.00038859055732010995,Malicious
+Web Attack ï¿½ Sql Injection,21,0.0007418547003383918,Malicious
+Infiltration,36,0.0012717509148658145,Malicious
+Web Attack ï¿½ XSS,652,0.023032822124791973,Malicious
+Web Attack ï¿½ Brute Force,1507,0.053236906352855065,Malicious
+Bot,1966,0.0694517305173942,Malicious
+DoS Slowhttptest,5499,0.19425995224575313,Malicious
+DoS slowloris,5796,0.20475189729339613,Malicious
+SSH-Patator,5897,0.20831986513788078,Malicious
+FTP-Patator,7938,0.28042107672791206,Malicious
+DoS GoldenEye,10293,0.3636147824087174,Malicious
+DDoS,128027,4.522734843820156,Malicious
+PortScan,158930,5.614427024989553,Malicious
+DoS Hulk,231073,8.162980531966342,Malicious

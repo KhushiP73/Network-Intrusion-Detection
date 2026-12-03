@@ -1,0 +1,113 @@
+model,strategy,attack_type,support,detected,missed,recall
+Decision Tree,Unweighted,Bot,292,205,87,0.702054794520548
+Decision Tree,Unweighted,DDoS,19202,19178,24,0.9987501301947713
+Decision Tree,Unweighted,DoS GoldenEye,1542,1535,7,0.9954604409857328
+Decision Tree,Unweighted,DoS Hulk,25905,25865,40,0.9984558965450685
+Decision Tree,Unweighted,DoS Slowhttptest,784,767,17,0.9783163265306123
+Decision Tree,Unweighted,DoS slowloris,806,794,12,0.9851116625310173
+Decision Tree,Unweighted,FTP-Patator,890,889,1,0.998876404494382
+Decision Tree,Unweighted,Heartbleed,2,2,0,1.0
+Decision Tree,Unweighted,Infiltration,5,4,1,0.8
+Decision Tree,Unweighted,PortScan,13520,13481,39,0.9971153846153846
+Decision Tree,Unweighted,SSH-Patator,483,478,5,0.989648033126294
+Decision Tree,Unweighted,Web Attack - Brute Force,220,216,4,0.9818181818181818
+Decision Tree,Unweighted,Web Attack - Sql Injection,3,0,3,0.0
+Decision Tree,Unweighted,Web Attack - XSS,98,92,6,0.9387755102040817
+Decision Tree,Binary Balanced,Bot,292,248,44,0.8493150684931506
+Decision Tree,Binary Balanced,DDoS,19202,19183,19,0.9990105197375273
+Decision Tree,Binary Balanced,DoS GoldenEye,1542,1530,12,0.9922178988326849
+Decision Tree,Binary Balanced,DoS Hulk,25905,25893,12,0.9995367689635205
+Decision Tree,Binary Balanced,DoS Slowhttptest,784,778,6,0.9923469387755102
+Decision Tree,Binary Balanced,DoS slowloris,806,796,10,0.9875930521091811
+Decision Tree,Binary Balanced,FTP-Patator,890,888,2,0.9977528089887641
+Decision Tree,Binary Balanced,Heartbleed,2,2,0,1.0
+Decision Tree,Binary Balanced,Infiltration,5,4,1,0.8
+Decision Tree,Binary Balanced,PortScan,13520,13494,26,0.9980769230769231
+Decision Tree,Binary Balanced,SSH-Patator,483,478,5,0.989648033126294
+Decision Tree,Binary Balanced,Web Attack - Brute Force,220,216,4,0.9818181818181818
+Decision Tree,Binary Balanced,Web Attack - Sql Injection,3,1,2,0.3333333333333333
+Decision Tree,Binary Balanced,Web Attack - XSS,98,92,6,0.9387755102040817
+Decision Tree,Undersampling 2:1,Bot,292,254,38,0.8698630136986302
+Decision Tree,Undersampling 2:1,DDoS,19202,19181,21,0.998906363920425
+Decision Tree,Undersampling 2:1,DoS GoldenEye,1542,1535,7,0.9954604409857328
+Decision Tree,Undersampling 2:1,DoS Hulk,25905,25892,13,0.9994981663771473
+Decision Tree,Undersampling 2:1,DoS Slowhttptest,784,772,12,0.9846938775510204
+Decision Tree,Undersampling 2:1,DoS slowloris,806,796,10,0.9875930521091811
+Decision Tree,Undersampling 2:1,FTP-Patator,890,889,1,0.998876404494382
+Decision Tree,Undersampling 2:1,Heartbleed,2,2,0,1.0
+Decision Tree,Undersampling 2:1,Infiltration,5,4,1,0.8
+Decision Tree,Undersampling 2:1,PortScan,13520,13507,13,0.9990384615384615
+Decision Tree,Undersampling 2:1,SSH-Patator,483,480,3,0.9937888198757764
+Decision Tree,Undersampling 2:1,Web Attack - Brute Force,220,217,3,0.9863636363636363
+Decision Tree,Undersampling 2:1,Web Attack - Sql Injection,3,1,2,0.3333333333333333
+Decision Tree,Undersampling 2:1,Web Attack - XSS,98,93,5,0.9489795918367347
+Decision Tree,Attack Subtype Weighted,Bot,292,250,42,0.8561643835616438
+Decision Tree,Attack Subtype Weighted,DDoS,19202,19194,8,0.9995833767315905
+Decision Tree,Attack Subtype Weighted,DoS GoldenEye,1542,1533,9,0.9941634241245136
+Decision Tree,Attack Subtype Weighted,DoS Hulk,25905,25874,31,0.9988033198224281
+Decision Tree,Attack Subtype Weighted,DoS Slowhttptest,784,778,6,0.9923469387755102
+Decision Tree,Attack Subtype Weighted,DoS slowloris,806,801,5,0.9937965260545906
+Decision Tree,Attack Subtype Weighted,FTP-Patator,890,888,2,0.9977528089887641
+Decision Tree,Attack Subtype Weighted,Heartbleed,2,2,0,1.0
+Decision Tree,Attack Subtype Weighted,Infiltration,5,3,2,0.6
+Decision Tree,Attack Subtype Weighted,PortScan,13520,13501,19,0.998594674556213
+Decision Tree,Attack Subtype Weighted,SSH-Patator,483,479,4,0.9917184265010351
+Decision Tree,Attack Subtype Weighted,Web Attack - Brute Force,220,215,5,0.9772727272727273
+Decision Tree,Attack Subtype Weighted,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Attack Subtype Weighted,Web Attack - XSS,98,97,1,0.9897959183673469
+Random Forest,Unweighted,Bot,292,105,187,0.3595890410958904
+Random Forest,Unweighted,DDoS,19202,19167,35,0.9981772732007083
+Random Forest,Unweighted,DoS GoldenEye,1542,1504,38,0.9753566796368353
+Random Forest,Unweighted,DoS Hulk,25905,25762,143,0.99447983014862
+Random Forest,Unweighted,DoS Slowhttptest,784,770,14,0.9821428571428571
+Random Forest,Unweighted,DoS slowloris,806,792,14,0.9826302729528535
+Random Forest,Unweighted,FTP-Patator,890,879,11,0.9876404494382023
+Random Forest,Unweighted,Heartbleed,2,2,0,1.0
+Random Forest,Unweighted,Infiltration,5,2,3,0.4
+Random Forest,Unweighted,PortScan,13520,13511,9,0.9993343195266272
+Random Forest,Unweighted,SSH-Patator,483,464,19,0.9606625258799172
+Random Forest,Unweighted,Web Attack - Brute Force,220,205,15,0.9318181818181818
+Random Forest,Unweighted,Web Attack - Sql Injection,3,1,2,0.3333333333333333
+Random Forest,Unweighted,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Binary Balanced,Bot,292,185,107,0.6335616438356164
+Random Forest,Binary Balanced,DDoS,19202,19179,23,0.9988022081033225
+Random Forest,Binary Balanced,DoS GoldenEye,1542,1531,11,0.9928664072632944
+Random Forest,Binary Balanced,DoS Hulk,25905,25860,45,0.998262883613202
+Random Forest,Binary Balanced,DoS Slowhttptest,784,777,7,0.9910714285714286
+Random Forest,Binary Balanced,DoS slowloris,806,796,10,0.9875930521091811
+Random Forest,Binary Balanced,FTP-Patator,890,888,2,0.9977528089887641
+Random Forest,Binary Balanced,Heartbleed,2,2,0,1.0
+Random Forest,Binary Balanced,Infiltration,5,4,1,0.8
+Random Forest,Binary Balanced,PortScan,13520,13515,5,0.9996301775147929
+Random Forest,Binary Balanced,SSH-Patator,483,472,11,0.9772256728778468
+Random Forest,Binary Balanced,Web Attack - Brute Force,220,217,3,0.9863636363636363
+Random Forest,Binary Balanced,Web Attack - Sql Injection,3,1,2,0.3333333333333333
+Random Forest,Binary Balanced,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Undersampling 2:1,Bot,292,167,125,0.571917808219178
+Random Forest,Undersampling 2:1,DDoS,19202,19170,32,0.9983335069263618
+Random Forest,Undersampling 2:1,DoS GoldenEye,1542,1526,16,0.9896238651102465
+Random Forest,Undersampling 2:1,DoS Hulk,25905,25831,74,0.9971434086083768
+Random Forest,Undersampling 2:1,DoS Slowhttptest,784,768,16,0.9795918367346939
+Random Forest,Undersampling 2:1,DoS slowloris,806,792,14,0.9826302729528535
+Random Forest,Undersampling 2:1,FTP-Patator,890,880,10,0.9887640449438202
+Random Forest,Undersampling 2:1,Heartbleed,2,2,0,1.0
+Random Forest,Undersampling 2:1,Infiltration,5,2,3,0.4
+Random Forest,Undersampling 2:1,PortScan,13520,13513,7,0.9994822485207101
+Random Forest,Undersampling 2:1,SSH-Patator,483,465,18,0.9627329192546584
+Random Forest,Undersampling 2:1,Web Attack - Brute Force,220,211,9,0.9590909090909091
+Random Forest,Undersampling 2:1,Web Attack - Sql Injection,3,0,3,0.0
+Random Forest,Undersampling 2:1,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Attack Subtype Weighted,Bot,292,252,40,0.863013698630137
+Random Forest,Attack Subtype Weighted,DDoS,19202,19181,21,0.998906363920425
+Random Forest,Attack Subtype Weighted,DoS GoldenEye,1542,1535,7,0.9954604409857328
+Random Forest,Attack Subtype Weighted,DoS Hulk,25905,25861,44,0.9983014861995754
+Random Forest,Attack Subtype Weighted,DoS Slowhttptest,784,778,6,0.9923469387755102
+Random Forest,Attack Subtype Weighted,DoS slowloris,806,797,9,0.988833746898263
+Random Forest,Attack Subtype Weighted,FTP-Patator,890,888,2,0.9977528089887641
+Random Forest,Attack Subtype Weighted,Heartbleed,2,2,0,1.0
+Random Forest,Attack Subtype Weighted,Infiltration,5,4,1,0.8
+Random Forest,Attack Subtype Weighted,PortScan,13520,13517,3,0.9997781065088758
+Random Forest,Attack Subtype Weighted,SSH-Patator,483,475,8,0.9834368530020704
+Random Forest,Attack Subtype Weighted,Web Attack - Brute Force,220,218,2,0.990909090909091
+Random Forest,Attack Subtype Weighted,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Attack Subtype Weighted,Web Attack - XSS,98,92,6,0.9387755102040817

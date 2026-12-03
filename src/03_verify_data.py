@@ -36,7 +36,7 @@ for name in ["train", "validation", "test"]:
         DATA_DIR / f"{name}.parquet"
     )
 
-    X = df[features]
+    X = df[features].astype("float32")
     y = df["Target"]
 
     print("\n" + "=" * 50)

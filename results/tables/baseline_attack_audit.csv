@@ -1,29 +1,29 @@
 model,attack_type,support,detected,missed,recall
-Decision Tree,Bot,292,241,51,0.8253424657534246
-Decision Tree,DDoS,19202,19180,22,0.9988542860118738
-Decision Tree,DoS GoldenEye,1543,1537,6,0.9961114711600778
-Decision Tree,DoS Hulk,25908,25882,26,0.9989964489732901
-Decision Tree,DoS Slowhttptest,784,773,11,0.985969387755102
-Decision Tree,DoS slowloris,808,802,6,0.9925742574257426
+Decision Tree,Bot,292,220,72,0.7534246575342466
+Decision Tree,DDoS,19202,19182,20,0.9989584418289762
+Decision Tree,DoS GoldenEye,1542,1536,6,0.9961089494163424
+Decision Tree,DoS Hulk,25905,25881,24,0.9990735379270411
+Decision Tree,DoS Slowhttptest,784,776,8,0.9897959183673469
+Decision Tree,DoS slowloris,806,795,11,0.9863523573200993
 Decision Tree,FTP-Patator,890,889,1,0.998876404494382
 Decision Tree,Heartbleed,2,2,0,1.0
-Decision Tree,Infiltration,5,5,0,1.0
-Decision Tree,PortScan,13520,13412,108,0.9920118343195267
-Decision Tree,SSH-Patator,483,476,7,0.9855072463768116
-Decision Tree,Web Attack - Brute Force,220,212,8,0.9636363636363636
-Decision Tree,Web Attack - Sql Injection,3,3,0,1.0
-Decision Tree,Web Attack - XSS,98,96,2,0.9795918367346939
-Random Forest,Bot,292,174,118,0.5958904109589042
-Random Forest,DDoS,19202,19177,25,0.9986980522862202
-Random Forest,DoS GoldenEye,1543,1532,11,0.9928710304601426
-Random Forest,DoS Hulk,25908,25834,74,0.997143739385518
-Random Forest,DoS Slowhttptest,784,766,18,0.9770408163265306
-Random Forest,DoS slowloris,808,800,8,0.9900990099009901
+Decision Tree,Infiltration,5,4,1,0.8
+Decision Tree,PortScan,13520,13441,79,0.9941568047337278
+Decision Tree,SSH-Patator,483,478,5,0.989648033126294
+Decision Tree,Web Attack - Brute Force,220,217,3,0.9863636363636363
+Decision Tree,Web Attack - Sql Injection,3,0,3,0.0
+Decision Tree,Web Attack - XSS,98,92,6,0.9387755102040817
+Random Forest,Bot,292,157,135,0.5376712328767124
+Random Forest,DDoS,19202,19184,18,0.9990625976460785
+Random Forest,DoS GoldenEye,1542,1528,14,0.9909208819714657
+Random Forest,DoS Hulk,25905,25840,65,0.9974908318857364
+Random Forest,DoS Slowhttptest,784,771,13,0.9834183673469388
+Random Forest,DoS slowloris,806,796,10,0.9875930521091811
 Random Forest,FTP-Patator,890,889,1,0.998876404494382
 Random Forest,Heartbleed,2,2,0,1.0
-Random Forest,Infiltration,5,5,0,1.0
-Random Forest,PortScan,13520,13437,83,0.9938609467455621
+Random Forest,Infiltration,5,4,1,0.8
+Random Forest,PortScan,13520,13445,75,0.9944526627218935
 Random Forest,SSH-Patator,483,476,7,0.9855072463768116
-Random Forest,Web Attack - Brute Force,220,215,5,0.9772727272727273
-Random Forest,Web Attack - Sql Injection,3,3,0,1.0
-Random Forest,Web Attack - XSS,98,95,3,0.9693877551020408
+Random Forest,Web Attack - Brute Force,220,213,7,0.9681818181818181
+Random Forest,Web Attack - Sql Injection,3,1,2,0.3333333333333333
+Random Forest,Web Attack - XSS,98,92,6,0.9387755102040817

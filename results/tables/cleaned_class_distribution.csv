@@ -1,11 +1,11 @@
 attack_type,count
-BENIGN,2094360
-DoS Hulk,172717
+BENIGN,2071536
+DoS Hulk,172697
 DDoS,128011
 PortScan,90130
-DoS GoldenEye,10286
+DoS GoldenEye,10282
 FTP-Patator,5931
-DoS slowloris,5384
+DoS slowloris,5372
 DoS Slowhttptest,5228
 SSH-Patator,3219
 Bot,1948

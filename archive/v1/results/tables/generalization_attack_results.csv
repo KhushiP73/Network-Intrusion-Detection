@@ -1,0 +1,63 @@
+model,experiment,attack_type,support,detected,missed,recall
+Decision Tree,Friday holdout,Bot,292,0,292,0.0
+Decision Tree,Friday holdout,DDoS,19202,12258,6944,0.6383710030205187
+Decision Tree,Friday holdout,PortScan,13520,107,13413,0.007914201183431953
+Random Forest,Friday holdout,Bot,292,0,292,0.0
+Random Forest,Friday holdout,DDoS,19202,12317,6885,0.641443599625039
+Random Forest,Friday holdout,PortScan,13520,26,13494,0.0019230769230769232
+Decision Tree,Random split without destination port,Bot,292,232,60,0.7945205479452054
+Decision Tree,Random split without destination port,DDoS,19202,19179,23,0.9988022081033225
+Decision Tree,Random split without destination port,DoS GoldenEye,1543,1538,5,0.9967595593000648
+Decision Tree,Random split without destination port,DoS Hulk,25908,25866,42,0.9983788791106994
+Decision Tree,Random split without destination port,DoS Slowhttptest,784,741,43,0.9451530612244898
+Decision Tree,Random split without destination port,DoS slowloris,808,798,10,0.9876237623762376
+Decision Tree,Random split without destination port,FTP-Patator,890,886,4,0.9955056179775281
+Decision Tree,Random split without destination port,Heartbleed,2,2,0,1.0
+Decision Tree,Random split without destination port,Infiltration,5,3,2,0.6
+Decision Tree,Random split without destination port,PortScan,13520,13514,6,0.9995562130177514
+Decision Tree,Random split without destination port,SSH-Patator,483,476,7,0.9855072463768116
+Decision Tree,Random split without destination port,Web Attack - Brute Force,220,214,6,0.9727272727272728
+Decision Tree,Random split without destination port,Web Attack - Sql Injection,3,3,0,1.0
+Decision Tree,Random split without destination port,Web Attack - XSS,98,93,5,0.9489795918367347
+Random Forest,Random split without destination port,Bot,292,180,112,0.6164383561643836
+Random Forest,Random split without destination port,DDoS,19202,19175,27,0.9985938964691178
+Random Forest,Random split without destination port,DoS GoldenEye,1543,1530,13,0.9915748541801686
+Random Forest,Random split without destination port,DoS Hulk,25908,25761,147,0.9943260768874479
+Random Forest,Random split without destination port,DoS Slowhttptest,784,756,28,0.9642857142857143
+Random Forest,Random split without destination port,DoS slowloris,808,800,8,0.9900990099009901
+Random Forest,Random split without destination port,FTP-Patator,890,888,2,0.9977528089887641
+Random Forest,Random split without destination port,Heartbleed,2,2,0,1.0
+Random Forest,Random split without destination port,Infiltration,5,5,0,1.0
+Random Forest,Random split without destination port,PortScan,13520,13514,6,0.9995562130177514
+Random Forest,Random split without destination port,SSH-Patator,483,447,36,0.9254658385093167
+Random Forest,Random split without destination port,Web Attack - Brute Force,220,199,21,0.9045454545454545
+Random Forest,Random split without destination port,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Random split without destination port,Web Attack - XSS,98,95,3,0.9693877551020408
+Decision Tree,Without Bwd Packet Length Std,Bot,292,238,54,0.815068493150685
+Decision Tree,Without Bwd Packet Length Std,DDoS,19202,19182,20,0.9989584418289762
+Decision Tree,Without Bwd Packet Length Std,DoS GoldenEye,1543,1522,21,0.9863901490602722
+Decision Tree,Without Bwd Packet Length Std,DoS Hulk,25908,25883,25,0.999035047089702
+Decision Tree,Without Bwd Packet Length Std,DoS Slowhttptest,784,771,13,0.9834183673469388
+Decision Tree,Without Bwd Packet Length Std,DoS slowloris,808,804,4,0.995049504950495
+Decision Tree,Without Bwd Packet Length Std,FTP-Patator,890,889,1,0.998876404494382
+Decision Tree,Without Bwd Packet Length Std,Heartbleed,2,2,0,1.0
+Decision Tree,Without Bwd Packet Length Std,Infiltration,5,4,1,0.8
+Decision Tree,Without Bwd Packet Length Std,PortScan,13520,13420,100,0.992603550295858
+Decision Tree,Without Bwd Packet Length Std,SSH-Patator,483,476,7,0.9855072463768116
+Decision Tree,Without Bwd Packet Length Std,Web Attack - Brute Force,220,212,8,0.9636363636363636
+Decision Tree,Without Bwd Packet Length Std,Web Attack - Sql Injection,3,2,1,0.6666666666666666
+Decision Tree,Without Bwd Packet Length Std,Web Attack - XSS,98,95,3,0.9693877551020408
+Random Forest,Without Bwd Packet Length Std,Bot,292,177,115,0.6061643835616438
+Random Forest,Without Bwd Packet Length Std,DDoS,19202,19176,26,0.998645974377669
+Random Forest,Without Bwd Packet Length Std,DoS GoldenEye,1543,1526,17,0.9889825016202204
+Random Forest,Without Bwd Packet Length Std,DoS Hulk,25908,25831,77,0.9970279450362822
+Random Forest,Without Bwd Packet Length Std,DoS Slowhttptest,784,763,21,0.9732142857142857
+Random Forest,Without Bwd Packet Length Std,DoS slowloris,808,800,8,0.9900990099009901
+Random Forest,Without Bwd Packet Length Std,FTP-Patator,890,889,1,0.998876404494382
+Random Forest,Without Bwd Packet Length Std,Heartbleed,2,2,0,1.0
+Random Forest,Without Bwd Packet Length Std,Infiltration,5,5,0,1.0
+Random Forest,Without Bwd Packet Length Std,PortScan,13520,13434,86,0.9936390532544379
+Random Forest,Without Bwd Packet Length Std,SSH-Patator,483,475,8,0.9834368530020704
+Random Forest,Without Bwd Packet Length Std,Web Attack - Brute Force,220,216,4,0.9818181818181818
+Random Forest,Without Bwd Packet Length Std,Web Attack - Sql Injection,3,3,0,1.0
+Random Forest,Without Bwd Packet Length Std,Web Attack - XSS,98,95,3,0.9693877551020408

@@ -1,6 +1,6 @@
 attack_type,removed_records
-DoS Hulk,4873
+DoS Hulk,4966
 PortScan,1053
-BENIGN,733
+BENIGN,763
 DDoS,6
-DoS slowloris,1
+DoS slowloris,2
