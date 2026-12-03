@@ -1,0 +1,9 @@
+file,original_rows,missing_label_rows,infinite_rows,invalid_feature_rows,valid_rows,removed_identifiers
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,0,34,34,225711,
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,0,371,371,286096,
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,0,122,122,190911,
+Monday-WorkingHours.pcap_ISCX.csv,529918,0,437,437,529481,
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,0,207,207,288395,
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,0,135,135,170231,
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,0,264,264,445645,
+Wednesday-workingHours.pcap_ISCX.csv,692703,0,1297,1297,691406,

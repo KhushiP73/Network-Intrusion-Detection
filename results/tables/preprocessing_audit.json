@@ -1,0 +1,21 @@
+{
+    "random_state": 42,
+    "training_sample_target": 210000,
+    "original_records": 2830743,
+    "valid_records_before_deduplication": 2827876,
+    "conflicting_records_removed": 6666,
+    "duplicate_records_removed": 301806,
+    "original_feature_count": 78,
+    "constant_features_removed": 8,
+    "final_feature_count": 70,
+    "validation_overlap_removed": 0,
+    "test_overlap_removed": 0,
+    "training_records": 210042,
+    "validation_records": 377912,
+    "test_records": 377912,
+    "feature_hash_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    }
+}
