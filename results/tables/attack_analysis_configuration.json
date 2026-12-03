@@ -1,0 +1,11 @@
+{
+    "random_state": 42,
+    "minimum_attack_support": 30,
+    "confidence_interval": "Wilson 95%",
+    "f1_tolerance": 0.002,
+    "macro_recall_tolerance": 0.01,
+    "fpr_tolerance": 0.0005,
+    "rare_attack_maximum_fpr": 0.0025,
+    "completed_configurations": 44,
+    "test_evaluated": false
+}

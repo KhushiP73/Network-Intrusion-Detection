@@ -1,16 +1,16 @@
-attack_type,full_count,common_count,excluded_count
-BENIGN,310730,65844,244886
-Bot,292,10,282
-DDoS,19202,106,19096
-DoS GoldenEye,1542,1057,485
-DoS Hulk,25905,14723,11182
-DoS Slowhttptest,784,62,722
-DoS slowloris,806,22,784
-FTP-Patator,890,153,737
-Heartbleed,2,2,0
-Infiltration,5,4,1
-PortScan,13520,8,13512
-SSH-Patator,483,35,448
-Web Attack - Brute Force,220,9,211
-Web Attack - Sql Injection,3,2,1
-Web Attack - XSS,98,5,93
+attack_type,full_count,common_count,excluded_count,retention_percent
+BENIGN,310730,65844,244886,21.190100730537765
+Bot,292,10,282,3.4246575342465753
+DDoS,19202,106,19096,0.5520258306426414
+DoS GoldenEye,1542,1057,485,68.5473411154345
+DoS Hulk,25905,14723,11182,56.834587917390465
+DoS Slowhttptest,784,62,722,7.908163265306122
+DoS slowloris,806,22,784,2.729528535980149
+FTP-Patator,890,153,737,17.191011235955056
+Heartbleed,2,2,0,100.0
+Infiltration,5,4,1,80.0
+PortScan,13520,8,13512,0.05917159763313609
+SSH-Patator,483,35,448,7.246376811594203
+Web Attack - Brute Force,220,9,211,4.090909090909091
+Web Attack - Sql Injection,3,2,1,66.66666666666667
+Web Attack - XSS,98,5,93,5.1020408163265305

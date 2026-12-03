@@ -1,0 +1,27 @@
+{
+    "random_state": 42,
+    "feature_subset_sizes": [
+        10,
+        20,
+        30
+    ],
+    "mutual_information_sample": 30000,
+    "permutation_sample": 10000,
+    "permutation_repeats": 3,
+    "correlation_threshold": 0.95,
+    "minimum_attack_support": 30,
+    "original_feature_count": 70,
+    "training_records": 210044,
+    "validation_records": 374482,
+    "common_validation_records": 82042,
+    "common_validation_retention_percent": 21.90812909565747,
+    "training_strategies": {
+        "Unweighted": null,
+        "Class Balanced": "balanced"
+    },
+    "number_of_feature_subsets": 11,
+    "completed_configurations": 44,
+    "evaluation_records": 88,
+    "total_runtime_seconds": 215.61591389999376,
+    "test_evaluated": false
+}

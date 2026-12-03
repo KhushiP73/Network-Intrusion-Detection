@@ -1,0 +1,84 @@
+model_file,error_type,attack_type,count,mean,median,min,max
+fs_decision_tree_unweighted_correlation.joblib,False Negative,Bot,89,0.14255667258032723,0.0,0.0,0.5
+fs_decision_tree_unweighted_correlation.joblib,False Negative,DDoS,24,0.16666666666666666,0.0,0.0,0.5
+fs_decision_tree_unweighted_correlation.joblib,False Negative,DoS GoldenEye,9,0.08148148148148149,0.0,0.0,0.3333333333333333
+fs_decision_tree_unweighted_correlation.joblib,False Negative,DoS Hulk,18,0.0565749235474006,0.0,0.0,0.5
+fs_decision_tree_unweighted_correlation.joblib,False Negative,DoS Slowhttptest,18,0.2408765733949108,0.16666666666666666,0.0,0.5
+fs_decision_tree_unweighted_correlation.joblib,False Negative,DoS slowloris,11,0.0303030303030303,0.0,0.0,0.16666666666666666
+fs_decision_tree_unweighted_correlation.joblib,False Negative,FTP-Patator,1,0.0,0.0,0.0,0.0
+fs_decision_tree_unweighted_correlation.joblib,False Negative,Infiltration,1,0.0,0.0,0.0,0.0
+fs_decision_tree_unweighted_correlation.joblib,False Negative,PortScan,34,0.10303280190580905,0.0,0.0,0.5
+fs_decision_tree_unweighted_correlation.joblib,False Negative,SSH-Patator,3,0.0,0.0,0.0,0.0
+fs_decision_tree_unweighted_correlation.joblib,False Negative,Web Attack - Brute Force,5,0.016666666666666666,0.0,0.0,0.08333333333333333
+fs_decision_tree_unweighted_correlation.joblib,False Negative,Web Attack - Sql Injection,2,0.0,0.0,0.0,0.0
+fs_decision_tree_unweighted_correlation.joblib,False Negative,Web Attack - XSS,6,0.013888888888888888,0.0,0.0,0.08333333333333333
+fs_decision_tree_unweighted_correlation.joblib,False Positive,BENIGN,319,0.9131569619024593,1.0,0.5384615384615384,1.0
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,Bot,82,0.14640744762373678,0.0042571906811505085,0.0,0.5
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,DDoS,26,0.011859838274932614,0.0,0.0,0.2857142857142857
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,DoS GoldenEye,23,0.01615142104272539,0.0,0.0,0.18181818181818182
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,DoS Hulk,27,0.08922769887682168,0.0,0.0,0.47368421052631576
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,DoS Slowhttptest,25,0.23428571428571426,0.3333333333333333,0.0,0.35714285714285715
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,DoS slowloris,5,0.21428571428571427,0.14285714285714285,0.0,0.42857142857142855
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,FTP-Patator,1,0.25,0.25,0.25,0.25
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,Heartbleed,2,0.47368421052631576,0.47368421052631576,0.47368421052631576,0.47368421052631576
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,Infiltration,1,0.0,0.0,0.0,0.0
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,PortScan,46,0.13043478260869565,0.0,0.0,0.5
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,SSH-Patator,8,0.2,0.2,0.0,0.4
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,Web Attack - Brute Force,14,0.36224489795918363,0.42857142857142855,0.0,0.5
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,Web Attack - Sql Injection,3,0.30952380952380953,0.25,0.25,0.42857142857142855
+fs_decision_tree_unweighted_permutation_10.joblib,False Negative,Web Attack - XSS,2,0.0,0.0,0.0,0.0
+fs_decision_tree_unweighted_permutation_10.joblib,False Positive,BENIGN,320,0.9134728348546342,1.0,0.6,1.0
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,Bot,21,0.22267864212120742,0.17504356768525725,0.04009885086123534,0.4902402784225944
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,DDoS,15,0.20631663873918624,0.23510928243056475,0.0,0.4675466029375804
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,DoS GoldenEye,12,0.2747488145895602,0.24924714426650296,0.07117857142857142,0.48848863020560174
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,DoS Hulk,8,0.2883972649928978,0.23270857545680446,0.1291020160942375,0.49479353054353054
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,DoS Slowhttptest,5,0.30822755993805506,0.28000037279449047,0.24355555555555555,0.4372980455790263
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,DoS slowloris,3,0.32725202295632383,0.3244310119083892,0.3244310119083892,0.3328940450521931
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,FTP-Patator,1,0.3892147263613198,0.3892147263613198,0.3892147263613198,0.3892147263613198
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,Infiltration,1,0.10524609753309305,0.10524609753309305,0.10524609753309305,0.10524609753309305
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,PortScan,7,0.33337256978302604,0.43764411733454933,0.02,0.4733637500066071
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,SSH-Patator,3,0.310295032373786,0.3271092348511704,0.27666662741901715,0.3271092348511704
+fs_random_forest_class_balanced_permutation_10.joblib,False Negative,Web Attack - XSS,3,0.3988228240832088,0.3809251797020675,0.35349845377170475,0.4620448387758541
+fs_random_forest_class_balanced_permutation_10.joblib,False Positive,BENIGN,405,0.721192905419261,0.6975186135274662,0.5000731821856844,0.9996638256079937
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,Bot,35,0.3057810796432176,0.3643782326707562,0.03169980241982514,0.49847479876124234
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,DDoS,17,0.25104184855281003,0.21009570535751645,0.0,0.47991949547970364
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,DoS GoldenEye,13,0.34241904799660666,0.3718954378954379,0.12130050505050505,0.49162403446226977
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,DoS Hulk,14,0.36408264886351394,0.45264580570501617,0.0998833182617812,0.4892831082899244
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,DoS Slowhttptest,6,0.27702683726487226,0.29905783329362656,0.1406757425580955,0.40496432262386967
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,DoS slowloris,7,0.32575119074938863,0.3686891452215156,0.12135606060606059,0.3972847446670976
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,FTP-Patator,1,0.2529620779619414,0.2529620779619414,0.2529620779619414,0.2529620779619414
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,Infiltration,3,0.2923451684767474,0.4230415622389307,0.026666666666666665,0.4273272765246449
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,PortScan,4,0.21880343152759268,0.22519723832319233,0.02,0.4048192494639861
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,SSH-Patator,7,0.3477445079722771,0.40046350908174516,0.12039933746991206,0.49929996611575583
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,Web Attack - Brute Force,1,0.34261894503985596,0.34261894503985596,0.34261894503985596,0.34261894503985596
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,Web Attack - Sql Injection,1,0.4305105432202207,0.4305105432202207,0.4305105432202207,0.4305105432202207
+fs_random_forest_class_balanced_permutation_20.joblib,False Negative,Web Attack - XSS,6,0.3696509880802086,0.370648396259587,0.27219108669108677,0.4816929989944696
+fs_random_forest_class_balanced_permutation_20.joblib,False Positive,BENIGN,384,0.7209030745061552,0.6914497240413633,0.5008399537548331,0.9996466334368179
+fs_random_forest_unweighted_full.joblib,False Negative,Bot,187,0.25123169521116506,0.2575982338457214,0.004866317075883989,0.49045048295591104
+fs_random_forest_unweighted_full.joblib,False Negative,DDoS,35,0.2504538168350969,0.2481588016896782,0.0,0.4995879120879122
+fs_random_forest_unweighted_full.joblib,False Negative,DoS GoldenEye,38,0.3618034912741085,0.38576158748574696,0.09047186147186148,0.47471572765008196
+fs_random_forest_unweighted_full.joblib,False Negative,DoS Hulk,143,0.33850966711769476,0.36437766242000097,0.01685064935064935,0.49700628093975247
+fs_random_forest_unweighted_full.joblib,False Negative,DoS Slowhttptest,14,0.25483220520105687,0.29928439669991674,0.08866422466422468,0.3516005661005661
+fs_random_forest_unweighted_full.joblib,False Negative,DoS slowloris,14,0.2821546267730995,0.31568477928458216,0.014285714285714285,0.49827813008247795
+fs_random_forest_unweighted_full.joblib,False Negative,FTP-Patator,11,0.398018187605457,0.43732460669900647,0.02398965714277819,0.4893752889602151
+fs_random_forest_unweighted_full.joblib,False Negative,Infiltration,3,0.32028571428571434,0.47947619047619056,0.0,0.4813809523809524
+fs_random_forest_unweighted_full.joblib,False Negative,PortScan,9,0.26255019700536736,0.30591269841269836,0.0,0.43350156831356484
+fs_random_forest_unweighted_full.joblib,False Negative,SSH-Patator,19,0.30898175467497163,0.2985749805749806,0.11918406217751937,0.48349242424242417
+fs_random_forest_unweighted_full.joblib,False Negative,Web Attack - Brute Force,15,0.3796712588304235,0.4072890613800871,0.2235284612990536,0.4803358100421316
+fs_random_forest_unweighted_full.joblib,False Negative,Web Attack - Sql Injection,2,0.16438464313464313,0.16438464313464313,0.11678146853146852,0.21198781773781775
+fs_random_forest_unweighted_full.joblib,False Negative,Web Attack - XSS,6,0.13179585310874345,0.13178266178266176,0.0700050505050505,0.19363942101676312
+fs_random_forest_unweighted_full.joblib,False Positive,BENIGN,99,0.8458624157151625,0.9800304146248507,0.5032411303289962,0.9987445028146631
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,Bot,128,0.32254920896516354,0.3493628702923678,0.0068429620806035344,0.4925710989486789
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,DDoS,19,0.21112930144462969,0.17772402809223561,0.00017629541393686718,0.4957606317591845
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,DoS GoldenEye,25,0.2946093594551283,0.30506162138515075,0.008,0.4976846340793709
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,DoS Hulk,25,0.34441480091918875,0.3744351419850054,0.04964280164280164,0.49075570127546875
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,DoS Slowhttptest,10,0.2721551683558959,0.2860197400638577,0.07995726495726496,0.43714729388258794
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,DoS slowloris,8,0.3439844847676117,0.42467584253265367,0.15477196137196134,0.4834041111966809
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,FTP-Patator,1,0.22939298402746677,0.22939298402746677,0.22939298402746677,0.22939298402746677
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,Infiltration,1,0.11,0.11,0.11,0.11
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,PortScan,9,0.26483819579962703,0.2503833969285949,0.0,0.4872698412698413
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,SSH-Patator,4,0.315281389491699,0.32589182203156797,0.1826484580220712,0.42669345588158886
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,Web Attack - Brute Force,6,0.4302026507494576,0.43144337176998293,0.3568737882762366,0.48534704558202885
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,Web Attack - Sql Injection,3,0.4379059141735781,0.4367478534537358,0.4171828554591713,0.4597870336078271
+fs_random_forest_unweighted_permutation_10.joblib,False Negative,Web Attack - XSS,3,0.2782612142133814,0.2874201012266028,0.2264201181701182,0.32094342324342323
+fs_random_forest_unweighted_permutation_10.joblib,False Positive,BENIGN,174,0.7545885393372072,0.7111642390693982,0.5029696969696971,0.9979439270806069

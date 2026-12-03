@@ -1,24 +1,24 @@
 removed,retained,absolute_correlation
-Bwd Packet Length Max,Bwd Packet Length Mean,0.9580103321350829
-Packet Length Mean,Average Packet Size,0.9977312024260382
-Max Packet Length,Packet Length Std,0.9832842598484998
-Avg Bwd Segment Size,Bwd Packet Length Mean,1.0
-Total Length of Bwd Packets,Subflow Bwd Bytes,0.9999998661426001
-Total Fwd Packets,Subflow Bwd Bytes,0.9911739417473711
-Subflow Fwd Packets,Subflow Bwd Bytes,0.9911739417473711
-Fwd Packet Length Mean,Avg Fwd Segment Size,1.0
-Total Backward Packets,Subflow Bwd Bytes,0.9816773531032148
+Bwd Packet Length Max,Bwd Packet Length Mean,0.9580103321351247
+Packet Length Mean,Average Packet Size,0.9977312024260414
+Max Packet Length,Packet Length Std,0.9832842598484909
+Avg Bwd Segment Size,Bwd Packet Length Mean,0.9999999999999998
+Total Length of Bwd Packets,Subflow Bwd Bytes,0.9999998661426064
+Total Fwd Packets,Subflow Bwd Bytes,0.9911739417473884
+Subflow Fwd Packets,Subflow Bwd Bytes,0.9911739417473884
+Fwd Packet Length Mean,Avg Fwd Segment Size,0.9999999999999999
+Total Backward Packets,Subflow Bwd Bytes,0.9816773531031998
 Fwd Header Length,Fwd Header Length.1,1.0
 Total Length of Fwd Packets,Subflow Fwd Bytes,1.0
-Flow IAT Max,Idle Min,0.9533862682029713
-Fwd IAT Max,Idle Min,0.9509165170944964
-Subflow Bwd Packets,Subflow Bwd Bytes,0.9816773531032148
-Fwd Packets/s,Flow Packets/s,0.9816547348280136
-min_seg_size_forward,Fwd Header Length.1,0.9749281722059048
-Idle Max,Idle Min,0.9625009219529501
-Flow Duration,Fwd IAT Total,0.9985234743574483
-Fwd Packet Length Std,Fwd Packet Length Max,0.9654316258822793
-Idle Mean,Idle Min,0.9904711103651306
+Flow IAT Max,Idle Min,0.9533862682029606
+Fwd IAT Max,Idle Min,0.9509165170944903
+Subflow Bwd Packets,Subflow Bwd Bytes,0.9816773531031998
+Fwd Packets/s,Flow Packets/s,0.9816547348280378
+min_seg_size_forward,Fwd Header Length.1,0.9749281722059104
+Idle Max,Idle Min,0.9625009219529215
+Flow Duration,Fwd IAT Total,0.9985234743574524
+Fwd Packet Length Std,Fwd Packet Length Max,0.9654316258822886
+Idle Mean,Idle Min,0.9904711103651097
 SYN Flag Count,Fwd PSH Flags,1.0
 CWE Flag Count,Fwd URG Flags,1.0
 ECE Flag Count,RST Flag Count,1.0
