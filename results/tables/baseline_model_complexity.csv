@@ -1,0 +1,3 @@
+model,number_of_trees,mean_tree_depth,total_nodes,total_leaves
+Decision Tree,1,27.0,863,432
+Random Forest,100,30.27,123382,61741
