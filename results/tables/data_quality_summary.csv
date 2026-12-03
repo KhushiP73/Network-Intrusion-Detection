@@ -1,0 +1,4 @@
+issue,count,percentage
+missing_rows,1358,0.04797327062188267
+infinite_rows,2867,0.1012808298033414
+duplicate_rows,256479,9.06048341371859
