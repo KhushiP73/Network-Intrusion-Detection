@@ -1,0 +1,64 @@
+{
+  "script": "11_no_port_day_holdout.py",
+  "seed": 42,
+  "features_removed": [
+    "Destination Port"
+  ],
+  "feature_count": 69,
+  "train_records": 210044,
+  "validation_records": 374482,
+  "test_records": 374482,
+  "holdout_days": [
+    "wednesday",
+    "friday"
+  ],
+  "day_train_target": 210000,
+  "fpr_limit": 0.01,
+  "thresholds_1pct_fpr": {
+    "Decision Tree": 0.01,
+    "Random Forest": 0.06
+  },
+  "day_estimators": {
+    "Decision Tree": {
+      "ccp_alpha": "0.0",
+      "class_weight": "None",
+      "criterion": "gini",
+      "max_depth": "20",
+      "max_features": "None",
+      "max_leaf_nodes": "None",
+      "min_impurity_decrease": "0.0",
+      "min_samples_leaf": "5",
+      "min_samples_split": "2",
+      "min_weight_fraction_leaf": "0.0",
+      "monotonic_cst": "None",
+      "random_state": "42",
+      "splitter": "best"
+    },
+    "Random Forest": {
+      "bootstrap": "True",
+      "ccp_alpha": "0.0",
+      "class_weight": "None",
+      "criterion": "gini",
+      "max_depth": "20",
+      "max_features": "sqrt",
+      "max_leaf_nodes": "None",
+      "max_samples": "None",
+      "min_impurity_decrease": "0.0",
+      "min_samples_leaf": "5",
+      "min_samples_split": "2",
+      "min_weight_fraction_leaf": "0.0",
+      "monotonic_cst": "None",
+      "n_estimators": "50",
+      "n_jobs": "-1",
+      "oob_score": "False",
+      "random_state": "42",
+      "verbose": "0",
+      "warm_start": "False"
+    }
+  },
+  "notes": [
+    "Same design as 09_robustness_analysis.py day holdout; only change is removing Destination Port.",
+    "Thresholds fitted on validation only. Calibration fitted on validation only.",
+    "Non-overlap populations exclude holdout rows whose no-port feature vector also appears in the development sample."
+  ]
+}

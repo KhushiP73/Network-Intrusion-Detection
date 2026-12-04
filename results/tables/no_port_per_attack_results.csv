@@ -1,0 +1,71 @@
+model,features,population,operating_point,attack_type,support,detected,missed,recall,holdout_day
+Decision Tree,no Destination Port,Full test,Default 0.5,BENIGN,310730,392,310338,0.0012615453931065555,
+Decision Tree,no Destination Port,Full test,Default 0.5,Bot,292,131,161,0.4486301369863014,
+Decision Tree,no Destination Port,Full test,Default 0.5,DDoS,19202,19153,49,0.9974481824809915,
+Decision Tree,no Destination Port,Full test,Default 0.5,DoS GoldenEye,1542,1519,23,0.9850843060959793,
+Decision Tree,no Destination Port,Full test,Default 0.5,DoS Hulk,25905,25837,68,0.9973750241266165,
+Decision Tree,no Destination Port,Full test,Default 0.5,DoS Slowhttptest,784,747,37,0.9528061224489796,
+Decision Tree,no Destination Port,Full test,Default 0.5,DoS slowloris,806,783,23,0.9714640198511166,
+Decision Tree,no Destination Port,Full test,Default 0.5,FTP-Patator,890,882,8,0.9910112359550561,
+Decision Tree,no Destination Port,Full test,Default 0.5,Heartbleed,2,2,0,1.0,
+Decision Tree,no Destination Port,Full test,Default 0.5,Infiltration,5,5,0,1.0,
+Decision Tree,no Destination Port,Full test,Default 0.5,PortScan,13520,13514,6,0.9995562130177514,
+Decision Tree,no Destination Port,Full test,Default 0.5,SSH-Patator,483,467,16,0.9668737060041408,
+Decision Tree,no Destination Port,Full test,Default 0.5,Web Attack - Brute Force,220,205,15,0.9318181818181818,
+Decision Tree,no Destination Port,Full test,Default 0.5,Web Attack - Sql Injection,3,0,3,0.0,
+Decision Tree,no Destination Port,Full test,Default 0.5,Web Attack - XSS,98,91,7,0.9285714285714286,
+Random Forest,no Destination Port,Full test,Default 0.5,BENIGN,310730,203,310527,0.000653300292858752,
+Random Forest,no Destination Port,Full test,Default 0.5,Bot,292,114,178,0.3904109589041096,
+Random Forest,no Destination Port,Full test,Default 0.5,DDoS,19202,19151,51,0.9973440266638892,
+Random Forest,no Destination Port,Full test,Default 0.5,DoS GoldenEye,1542,1494,48,0.9688715953307393,
+Random Forest,no Destination Port,Full test,Default 0.5,DoS Hulk,25905,25693,212,0.9918162516888631,
+Random Forest,no Destination Port,Full test,Default 0.5,DoS Slowhttptest,784,756,28,0.9642857142857143,
+Random Forest,no Destination Port,Full test,Default 0.5,DoS slowloris,806,799,7,0.9913151364764268,
+Random Forest,no Destination Port,Full test,Default 0.5,FTP-Patator,890,875,15,0.9831460674157303,
+Random Forest,no Destination Port,Full test,Default 0.5,Heartbleed,2,2,0,1.0,
+Random Forest,no Destination Port,Full test,Default 0.5,Infiltration,5,5,0,1.0,
+Random Forest,no Destination Port,Full test,Default 0.5,PortScan,13520,13515,5,0.9996301775147929,
+Random Forest,no Destination Port,Full test,Default 0.5,SSH-Patator,483,428,55,0.8861283643892339,
+Random Forest,no Destination Port,Full test,Default 0.5,Web Attack - Brute Force,220,205,15,0.9318181818181818,
+Random Forest,no Destination Port,Full test,Default 0.5,Web Attack - Sql Injection,3,0,3,0.0,
+Random Forest,no Destination Port,Full test,Default 0.5,Web Attack - XSS,98,90,8,0.9183673469387755,
+Decision Tree,no Destination Port,Full holdout,Default 0.5,BENIGN,439683,551,439132,0.0012531755833179814,wednesday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,DoS GoldenEye,10293,0,10293,0.0,wednesday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,DoS Hulk,230124,3610,226514,0.01568719472979785,wednesday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,DoS Slowhttptest,5499,15,5484,0.002727768685215494,wednesday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,DoS slowloris,5796,524,5272,0.0904071773636991,wednesday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,Heartbleed,11,0,11,0.0,wednesday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,BENIGN,430626,496,430130,0.0011518115487685369,wednesday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,DoS GoldenEye,10293,0,10293,0.0,wednesday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,DoS Hulk,229916,3610,226306,0.015701386593364532,wednesday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,DoS Slowhttptest,5499,15,5484,0.002727768685215494,wednesday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,DoS slowloris,5796,524,5272,0.0904071773636991,wednesday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,Heartbleed,11,0,11,0.0,wednesday
+Random Forest,no Destination Port,Full holdout,Default 0.5,BENIGN,439683,176,439507,0.0004002883895897726,wednesday
+Random Forest,no Destination Port,Full holdout,Default 0.5,DoS GoldenEye,10293,0,10293,0.0,wednesday
+Random Forest,no Destination Port,Full holdout,Default 0.5,DoS Hulk,230124,175,229949,0.0007604595783143001,wednesday
+Random Forest,no Destination Port,Full holdout,Default 0.5,DoS Slowhttptest,5499,67,5432,0.012184033460629205,wednesday
+Random Forest,no Destination Port,Full holdout,Default 0.5,DoS slowloris,5796,1039,4757,0.1792615596963423,wednesday
+Random Forest,no Destination Port,Full holdout,Default 0.5,Heartbleed,11,0,11,0.0,wednesday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,BENIGN,430626,121,430505,0.0002809862850826471,wednesday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,DoS GoldenEye,10293,0,10293,0.0,wednesday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,DoS Hulk,229916,175,229741,0.0007611475495398319,wednesday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,DoS Slowhttptest,5499,67,5432,0.012184033460629205,wednesday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,DoS slowloris,5796,1039,4757,0.1792615596963423,wednesday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,Heartbleed,11,0,11,0.0,wednesday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,BENIGN,413933,3895,410038,0.009409735391959568,friday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,Bot,1956,0,1956,0.0,friday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,DDoS,128025,59228,68797,0.4626283928920133,friday
+Decision Tree,no Destination Port,Full holdout,Default 0.5,PortScan,158804,564,158240,0.0035515478199541575,friday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,BENIGN,405241,3895,401346,0.009611564476447348,friday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,Bot,1945,0,1945,0.0,friday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,DDoS,128025,59228,68797,0.4626283928920133,friday
+Decision Tree,no Destination Port,Subset nonoverlap,Default 0.5,PortScan,145195,564,144631,0.003884431282068942,friday
+Random Forest,no Destination Port,Full holdout,Default 0.5,BENIGN,413933,157,413776,0.000379288435568075,friday
+Random Forest,no Destination Port,Full holdout,Default 0.5,Bot,1956,0,1956,0.0,friday
+Random Forest,no Destination Port,Full holdout,Default 0.5,DDoS,128025,80970,47055,0.6324545987111893,friday
+Random Forest,no Destination Port,Full holdout,Default 0.5,PortScan,158804,159,158645,0.00100123422583814,friday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,BENIGN,405241,157,405084,0.00038742377992355165,friday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,Bot,1945,0,1945,0.0,friday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,DDoS,128025,80970,47055,0.6324545987111893,friday
+Random Forest,no Destination Port,Subset nonoverlap,Default 0.5,PortScan,145195,159,145036,0.0010950790316470952,friday

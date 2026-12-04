@@ -1,0 +1,3 @@
+model,features,fpr_limit,threshold,validation_recall_at_threshold,validation_fpr_at_threshold
+Decision Tree,no Destination Port,0.01,0.01,0.9970040155602962,0.008142116950407105
+Random Forest,no Destination Port,0.01,0.06,0.9993725687037269,0.009908924146365012

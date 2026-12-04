@@ -1,0 +1,15 @@
+model,features,population,method,brier,log_loss,ece
+Decision Tree,no Destination Port,Full test,uncalibrated,0.0018099302261806362,0.027396332783938285,0.0009194795425521095
+Random Forest,no Destination Port,Full test,uncalibrated,0.0016994045258640212,0.007647203321693151,0.0023795701327235315
+Decision Tree,no Destination Port,Full test,Platt,0.0019433447716851607,0.011517606007437736,0.0004559511875349717
+Decision Tree,no Destination Port,Full test,Isotonic,0.0017733154842930544,0.009918340747119059,0.00012522828040901276
+Random Forest,no Destination Port,Full test,Platt,0.0018190136347026266,0.00894636106451735,0.0006858914221575561
+Random Forest,no Destination Port,Full test,Isotonic,0.0015435447070608868,0.006070564539507953,0.00026938926090627497
+Decision Tree,no Destination Port,wednesday holdout (Full holdout),uncalibrated,0.34014107723935494,10.915210048383104,0.3476693996827566
+Decision Tree,no Destination Port,wednesday holdout (Subset nonoverlap),uncalibrated,0.344424675776276,11.052841614048775,0.35205269198981853
+Random Forest,no Destination Port,wednesday holdout (Full holdout),uncalibrated,0.28677619058799275,1.4886155587311278,0.3198844529374713
+Random Forest,no Destination Port,wednesday holdout (Subset nonoverlap),uncalibrated,0.2903375657406922,1.5061362400334448,0.32401059533022053
+Decision Tree,no Destination Port,friday holdout (Full holdout),uncalibrated,0.33782817816328387,11.377077901719417,0.3513582821930003
+Decision Tree,no Destination Port,friday holdout (Subset nonoverlap),uncalibrated,0.32887773689906685,11.058742823820655,0.34288922988054316
+Random Forest,no Destination Port,friday holdout (Full holdout),uncalibrated,0.29730908135335427,3.314309810898699,0.32196704636177226
+Random Forest,no Destination Port,friday holdout (Subset nonoverlap),uncalibrated,0.2870409537206958,3.1654053573678924,0.31252951743012114
